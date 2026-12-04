@@ -8,6 +8,10 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.3.0-beta.6] - 2026-12-04
+
+**Required update.** Older versions stop backing up until you update. Offload now needs your personal beta code; ask for one if you haven't got it.
+
 ### Added
 - **Card log.** A new screen in the sidebar lists every card you've backed up, by shoot, and says plainly where each one stands: safe to format in camera (verified on 2 drives and the shoot is wrapped), keep for now (only one copy, or the shoot is still going), or don't format (files not backed up, or the backup didn't finish). Offload still never formats a card; you do that in the camera.
 - **"Is this shoot finished?"** After a card is verified on two drives, Offload asks. Yes marks the shoot wrapped and its cards safe to format; Still shooting keeps the card as an extra copy; "I need the card now" clears it early and notes that in the log. Plug a cleared card back in with new footage and it turns red again.
