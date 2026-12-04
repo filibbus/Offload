@@ -8,10 +8,30 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Added
+- **Card log.** A new screen in the sidebar lists every card you've backed up, by shoot, and says plainly where each one stands: safe to format in camera (verified on 2 drives and the shoot is wrapped), keep for now (only one copy, or the shoot is still going), or don't format (files not backed up, or the backup didn't finish). Offload still never formats a card; you do that in the camera.
+- **"Is this shoot finished?"** After a card is verified on two drives, Offload asks. Yes marks the shoot wrapped and its cards safe to format; Still shooting keeps the card as an extra copy; "I need the card now" clears it early and notes that in the log. Plug a cleared card back in with new footage and it turns red again.
+- **Light or dark.** Settings › General: follow the system, or always use light or dark.
+- **Private beta.** Offload now asks for your personal beta code the first time it opens. It's checked on your computer; nothing is sent anywhere. Settings shows who you're testing as and until when, and you're warned a week before a code runs out.
+- **Fold the sidebar.** The button at the top of the sidebar folds it into a slim column of icons, so there's more room for the card or shoot you're looking at. Hover an icon to see its name. Offload remembers your choice.
+- **Mac menu bar.** The Offload menu now has Check for Updates… and Settings… (⌘,). File has Back Up a Folder… (⌘O) and Eject Card (⌘E). View folds the sidebar (⌃⌘S) and jumps to Cards, Shoots, Card log and Cameras (⌘1–⌘4). Help has the patch notes and Report a Bug.
+- **Shortcuts on Windows.** Ctrl+, opens Settings, Ctrl+B folds the sidebar, Ctrl+O backs up a folder, Ctrl+E ejects the card, and Ctrl+1 to Ctrl+4 switch screens.
+- **Required updates.** When an update is marked as required, Offload asks you to install it before starting another backup. A backup that's running always finishes, and Offload keeps working while you're offline.
+
+### Changed
+- "Get test versions" is gone from Settings: every version is a beta for now, and beta copies always get beta updates.
+- Offload refuses to start if its files have been changed.
+
 ### Improved
+- **Settings has categories.** General, Backups, After each backup, Cloud copy, DaVinci Resolve, Lightroom Classic, Downloads, and Updates and feedback, listed down the left, instead of one long page. A dot marks Updates when a new version is waiting, and update notifications open that page.
+- Alpha builds show what's in them (the notes not released yet) in What's new and at the top of the patch notes, instead of "Bug fixes and improvements".
+- The video summary on a card breaks between items instead of in the middle of one.
+- The notification after a backup says whether the card is safe to format, or why to keep it.
 - Settings › Lightroom Classic now says to turn off Lightroom's own import dialog for memory cards, so Lightroom can't import and eject a card before Offload has backed it up.
 
 ### Fixed
+- In Shoots, the Business heading was partly hidden under the first client.
+- If the system wouldn't say anything about a card (maker, capacity, reader), "About this card" kept spinning. It now says no details were shared.
 - Recorder audio that was on a camera card (a RØDE recording copied onto the Sony card, say) now goes into the recorder's bin in Resolve instead of the camera's.
 
 ## [0.3.0-beta.5] - 2026-12-04
