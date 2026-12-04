@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in Offload didn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please don't include anything private (client names, file paths you'd rather not share).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: I plugged in my FX3 card and chose Both, but the photos weren't copied…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Plug in a card
+        2. Choose …
+        3. …
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Offload?
+      options:
+        - Backing up a card
+        - Shoots and folders
+        - Cameras and detection
+        - DaVinci Resolve
+        - Timecode audio
+        - Ejecting drives
+        - Menu bar / tray
+        - Updates
+        - Something else
+  - type: input
+    id: camera
+    attributes:
+      label: Camera, card or recorder (if it's about one)
+      placeholder: Sony FX3, 160 GB CFexpress Type A
+  - type: input
+    id: version
+    attributes:
+      label: Offload version
+      description: Filled in when you report from the app. Otherwise see Settings › Updates and feedback.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Computer
+      placeholder: macOS 15.2 (arm64) / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag screenshots in here.

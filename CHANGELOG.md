@@ -1,0 +1,80 @@
+# Patch notes
+
+Every version of Offload and what changed in it. The app shows these notes when an update is
+available and again after it installs. Newest first.
+
+How to write them: put changes under **Unreleased** as you go, grouped as Added, Improved and Fixed.
+`npm run release -- patch` (or `minor`, or an exact version) turns them into the next version's notes.
+
+## [Unreleased]
+
+## [0.3.0-beta.3] - 2026-12-03
+
+### Improved
+- **Crash reports include the recent log.** If you've chosen to send crash reports, each one now carries the last few hundred lines of Offload's log, with paths and names removed like the report itself, so problems can be found and fixed without asking you for anything.
+
+## [0.3.0-beta.2] - 2026-12-03
+
+### Added
+- **Crash reports and performance stats, if you want to help.** Offload asks once whether it may send a report when it hits an error or crashes. A separate switch shares anonymous numbers about each backup (file count, size, time, MB/s, verify and scan time, card type), so Offload can get faster on more kinds of cards and drives. Both are off until you say yes, and can be changed in **Settings › Updates and feedback**. File paths, client, shoot and card names are removed before anything is sent; your footage, settings and cloud keys never leave your computer.
+- **Report a bug can include the recent log.** It's copied to the clipboard with paths and names removed, for you to paste into the bug report.
+- **Back up from the menu bar.** Plug in a card and Offload's menu bar (or tray) popover opens with the card's new files, ready to back up into a new or existing shoot, without opening the main window. Turn it off in Settings if you'd rather it stayed shut.
+- **See what's on a card before you back it up.** Offload reads each clip and photo: recording format (XAVC S, S-I, HS, ProRes…), resolution, frame rate, bit depth, log curve, length, vertical or horizontal, RAW or JPEG, camera, lens and date. The card shows a summary, and clicking any file shows its details.
+- **Thumbnails** for clips and photos, from the camera's own previews where it made them. They're kept on this computer only; nothing is written to the card.
+- **Send to Resolve window.** Before a new project is made, choose its name (filled in from the shoot), horizontal or vertical, the timeline resolution (your footage's own format is picked for you, with the usual Resolve presets) and the frame rate.
+- **Search every backup.** Find any file you've backed up by name, shoot, client, camera, lens, format, 4K, 25p, S-Log3, vertical or RAW, with thumbnails, and show it in Finder or Explorer. Works without the drives connected.
+- **Thumbnails on the Shoots list**, a strip per shoot.
+- **Backup reports.** Each backup saves a PDF summary and a CSV with every file's SHA-256 checksum in the shoot's Reports folder, ready to hand to a client.
+- **Proxies.** Turn on Make proxies and Offload makes 1080p ProRes 422 Proxy or H.264 copies of each clip in the background, from the backup, so the card can be ejected straight away. Resolve links them automatically when you send the shoot. Shoots already backed up can get proxies from the Shoots list.
+- **Rename on backup (optional, off by default).** Name files from a pattern like {date}_{shoot}_{clip}. Files that belong to a clip, like Sony XML, follow its new name, and the card's folders stay as they are.
+- **Cloud copy.** Upload a third copy to Backblaze B2, Wasabi, Cloudflare R2, Amazon S3 or any S3-compatible storage after each verified backup. The provider checks every upload, files already there are skipped, and the secret key is kept in the system keychain.
+- **Already backed up elsewhere.** A card shows which shoots its files are already in before you copy anything.
+- **LUTs are now optional and off by default.** Turn on Apply a LUT to log footage in Settings, or tick it in the Send to Resolve window.
+
+### Improved
+- The camera's own thumbnail files (Sony THMBNL, GoPro and DJI .THM) are no longer counted as photos or backed up. Offload still uses them to show thumbnails while the card is plugged in.
+- If the backup drive fills up or is unplugged mid-backup, Offload stops straight away and says why, instead of failing every remaining file. Backing up the card again finishes into the same folder.
+- If Offload's saved data is ever damaged, it's restored from the copy made at the last launch instead of the app failing to open.
+
+### Fixed
+- **Check for updates works in the installed app.** Earlier versions always answered "GitHub answered 404" and never found an update. If you're on 0.2.0 or earlier, download this version from the website once; after that Offload updates itself.
+- Show in Finder only opens folders inside your backup destinations, and Eject only works on drives Offload shows as ejectable.
+- Half-written files are removed when a file fails to copy.
+- Beta versions now find newer betas on Check for updates, even with Get test versions turned off.
+
+## [0.2.0-beta.2] - 2026-12-03
+
+### Fixed
+- On a Mac, a freshly downloaded Offload no longer says it is "damaged and can't be opened". The app is now properly signed, so macOS offers Open Anyway in Privacy & Security instead.
+
+## [0.2.0-beta.1] - 2026-12-03
+
+### Added
+- **Automatic updates.** Offload checks GitHub for new versions every few hours. On Windows the update downloads in the background and installs when you click Restart to update. On a Mac the new version downloads, Offload checks it, swaps itself and reopens.
+- **Patch notes.** See what's new before you update, and again right after. All past notes are in Settings › Updates and feedback.
+- **Report a bug** from Settings or the patch notes. It opens a GitHub bug report with your Offload version and system filled in.
+- **Test versions.** Turn on Get test versions in Settings to try beta builds early.
+- **Downloads on GitHub** for Mac (Apple silicon and Intel) and Windows, built and published automatically.
+
+### Fixed
+- Check for updates no longer fails when many checks come from one internet connection, and says what's wrong when it can't reach GitHub.
+
+## [0.1.0] - 2026-12-03
+
+The first version.
+
+### Added
+- Card backup for Mac and Windows: every file copied and checked byte for byte, optionally to a second drive at the same time.
+- Business and Personal shoots, organised into client and shoot folders, with a photo, video or both choice per card.
+- Knows what's already backed up, so plugging a card in again only copies what's new.
+- Camera library with automatic camera detection, and recorder detection for timecode mics (RØDE Wireless PRO, DJI Mic, Hollyland Lark, Deity, Tentacle, Zoom, Tascam and more).
+- DaVinci Resolve: Send to Resolve builds a project with bins per camera and card, reel names, proxies, LUTs for log footage, audio synced by timecode or waveform, and a Dailies timeline. New projects take the footage's resolution and frame rate, and the Deliver page exports to the shoot's Exports folder.
+- Per-shoot timecode choice and Add timecode audio for recorder files.
+- Eject cards and drives from the sidebar and the menu bar / tray.
+- Menu bar (Mac) and system tray (Windows) widget.
+
+### Improved
+- Keeps the computer awake during a backup.
+- Checks every backup drive is plugged in before counting a file as backed up.
+- Finishes a backup that was cut off by a crash or an unplugged card, into the same folder.
+- Faster card reading: much less of each file is read to recognise it.

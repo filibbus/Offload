@@ -1,0 +1,15 @@
+name: Idea or request
+description: Something you'd like Offload to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What are you trying to do, and how would this help?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Offload version

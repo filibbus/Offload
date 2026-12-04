@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offload — camera card backup</title>
+  <meta name="description" content="Plug in a camera card and Offload copies every new file, checks each copy byte for byte, files it by client and shoot, and hands the footage to DaVinci Resolve. For Mac and Windows." />
+  <meta name="theme-color" content="#0e0e10" />
+  <meta property="og:title" content="Offload — camera card backup" />
+  <meta property="og:description" content="Copy, verify and organise camera cards on Mac and Windows. Sends footage straight to DaVinci Resolve." />
+  <meta property="og:image" content="images/card.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top"><img src="images/icon.png" alt="" width="28" height="28" />Offload</a>
+      <nav class="links">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#resolve">Resolve</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn primary small" href="#download">Download</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <p class="pill"><span class="dot"></span><span id="hero-version">For Mac and Windows</span></p>
+        <h1>Is that card<br /><span class="grad">really backed up?</span></h1>
+        <p class="lede">Offload copies every new file off your camera card, reads each copy back to prove it matches, and files it by client and shoot. When it says it's safe to eject, it is.</p>
+        <div class="cta center" id="hero-cta">
+          <a class="btn primary big" href="https://github.com/filibbus/Offload/releases" data-dl="auto">Download Offload</a>
+          <a class="btn ghost big" href="#how-it-works">How it works</a>
+        </div>
+        <p class="fine" id="hero-fine">Free while in beta · macOS 12+ and Windows 10/11</p>
+      </div>
+      <div class="wrap">
+        <figure class="shot hero-shot">
+          <img src="images/card.jpg" width="1800" height="1175" alt="Offload showing a Sony FX3 card: 8 clips in XAVC S-I 4K S-Log3 and 6 photos, ready to back up into a client shoot folder" />
+        </figure>
+        <ul class="proof">
+          <li><b>SHA-256</b><span>on every copy</span></li>
+          <li><b>2 drives</b><span>at once, card read once</span></li>
+          <li><b>77 cameras</b><span>recognised from the files</span></li>
+          <li><b>0 writes</b><span>to your card, ever</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how" id="how-it-works">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">How it works</p>
+          <h2>Plug in. Pick the shoot. Eject.</h2>
+          <p class="sub">The same careful routine at the end of every shoot day, without the checklist.</p>
+        </header>
+
+        <div class="step">
+          <div class="copy">
+            <span class="n">1</span>
+            <h3>Plug in the card</h3>
+            <p>Offload pops up from the menu bar the moment a card goes in. It counts what isn't backed up yet, names the camera from the clips themselves, and shows what's on it: format, resolution, frame rate, log curve, vertical clips, RAW or JPEG.</p>
+            <p class="muted small">Already backed up some of it? It says which shoot those files are in and only copies what's new.</p>
+          </div>
+          <div class="art tray-art">
+            <img src="images/tray.png" width="360" height="520" loading="lazy" alt="Offload's menu bar popover offering to back up 14 new files from card A002 FX3 into an existing shoot" />
+          </div>
+        </div>
+
+        <div class="step flip">
+          <div class="copy">
+            <span class="n">2</span>
+            <h3>Pick the shoot</h3>
+            <p>Business for a client or Personal. Photos, video or both. You see the exact folder before a single file is copied:</p>
+            <p class="path"><code>Business › Northwind Coffee › 2026-12-03 Winter menu launch › Footage › Sony FX3 › Card 01</code></p>
+          </div>
+          <figure class="shot"><img src="images/files.jpg" width="1800" height="1175" loading="lazy" alt="The card's files with thumbnails and details for each clip, one vertical clip expanded" /></figure>
+        </div>
+
+        <div class="step">
+          <div class="copy">
+            <span class="n">3</span>
+            <h3>Wait for the green tick</h3>
+            <p>The card is read once and written to every drive. Each copy is read back and its checksum compared with the card's. Only then does Offload say it's safe to eject, and a backup report is saved with the shoot.</p>
+          </div>
+          <figure class="shot"><img src="images/done.jpg" width="1800" height="1175" loading="lazy" alt="Backed up and verified: 22 files into Northwind Coffee, Winter menu launch, with buttons for the backup report and Send to Resolve" /></figure>
+        </div>
+
+        <div class="step flip">
+          <div class="copy">
+            <span class="n">4</span>
+            <h3>Start editing</h3>
+            <p>Send the shoot to DaVinci Resolve and the project is built for you, proxies linked and audio synced. Or find any clip later by searching what you remember about it.</p>
+            <a class="link" href="#resolve">What Resolve gets →</a>
+          </div>
+          <figure class="shot"><img src="images/shoots.jpg" width="1800" height="1175" loading="lazy" alt="The Shoots list grouped by client, with a thumbnail strip, Reports, Make proxies and Send to Resolve per shoot" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">Features</p>
+          <h2>Everything after “cut”</h2>
+          <p class="sub">The boring, important part of the job, done the same way every time.</p>
+        </header>
+        <div class="grid">
+          <article><div class="ic">✓</div><h3>Every copy verified</h3><p>Byte-for-byte SHA-256 checks on every destination before anything is called safe.</p></article>
+          <article><div class="ic">⧉</div><h3>Second drive, same pass</h3><p>Mirror to another drive while you copy. The card is still read only once.</p></article>
+          <article><div class="ic">⇄</div><h3>Only what's new</h3><p>Files are known by their content, not their name. Plug a card in again and only new clips copy.</p></article>
+          <article><div class="ic">⌕</div><h3>Search every backup</h3><p>“northwind s-log3”, “vertical 4k”, “raw”. Finds files with thumbnails, even with the drives unplugged.</p></article>
+          <article><div class="ic">▤</div><h3>Reports for clients</h3><p>A PDF summary and a CSV with every file's checksum, saved in the shoot's Reports folder.</p></article>
+          <article><div class="ic">▶</div><h3>Proxies in the background</h3><p>1080p ProRes Proxy or H.264, made from the backup so the card can go back in the camera.</p></article>
+          <article><div class="ic">☁</div><h3>Cloud copy</h3><p>A third copy to Backblaze B2, Wasabi, Cloudflare R2, S3 or any S3-compatible storage.</p></article>
+          <article><div class="ic">Aa</div><h3>Rename if you like</h3><p>Optional names like <code>{date}_{shoot}_{clip}</code>. Sony XML and other sidecars follow their clip.</p></article>
+          <article><div class="ic">⏏</div><h3>Lives in the menu bar</h3><p>Back up, watch progress and eject from the menu bar on Mac or the tray on Windows.</p></article>
+          <article><div class="ic">☾</div><h3>Survives the unexpected</h3><p>Drive full, card pulled, power cut: Offload stops cleanly and finishes into the same folder next time.</p></article>
+          <article><div class="ic">🔒</div><h3>Read-only on cards</h3><p>Never writes to, renames or deletes anything on a card. Your library stays on your computer.</p></article>
+          <article><div class="ic">↻</div><h3>Updates itself</h3><p>New versions install in the background, with patch notes before and after.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="search-sec">
+      <div class="wrap split-in">
+        <div class="copy">
+          <p class="eyebrow">Search</p>
+          <h2>Find the clip, not the drive</h2>
+          <p class="sub">Type what you remember: client, shoot, camera, lens, 4K, 25p, S-Log3, vertical, RAW. Offload knows every file it has ever backed up and shows you where it lives.</p>
+        </div>
+        <figure class="shot"><img src="images/search.jpg" width="1800" height="1175" loading="lazy" alt="Search results for 'northwind s-log3': eight clips with thumbnails and their format details" /></figure>
+      </div>
+    </section>
+
+    <!-- Resolve -->
+    <section class="resolve" id="resolve">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">DaVinci Resolve</p>
+          <h2>From card to timeline in one click</h2>
+          <p class="sub">Send to Resolve asks for the project name, timeline resolution and frame rate (your footage's own are picked for you), then builds:</p>
+        </header>
+        <ul class="ticks cols">
+          <li>Bins per camera and card, with reel names</li>
+          <li>Proxies linked automatically</li>
+          <li>Timecode audio synced to the camera clips</li>
+          <li>A Dailies timeline in shooting order</li>
+          <li>Optional LUT on log footage</li>
+          <li>Deliver set to the shoot's Exports folder</li>
+        </ul>
+        <ul class="chips">
+          <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series &amp; H6</li><li>Tascam DR-10L</li><li>Sound Devices MixPre</li><li>any Broadcast WAV recorder</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="price">
+      <div class="wrap">
+        <div class="price-card">
+          <div>
+            <p class="eyebrow">Price</p>
+            <h2>Free while in beta</h2>
+            <p class="sub">Every feature, on as many Macs and PCs as you like. No account, no sign-in, nothing sent anywhere unless you turn on cloud copy.</p>
+          </div>
+          <a class="btn primary big" href="#download">Get Offload</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap narrow">
+        <header class="head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions</h2>
+        </header>
+        <details><summary>Does Offload change anything on my card?</summary><p>No. It only reads. It never writes, renames or deletes anything on a card, and its thumbnails and file details are kept on your computer. Formatting the card stays your job, in the camera.</p></details>
+        <details><summary>How do I know the copy is good?</summary><p>After copying, Offload reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
+        <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Offload stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
+        <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. 77 cameras from Sony, Canon, Fujifilm, Panasonic, Nikon, Blackmagic, DJI and GoPro are recognised by name from their files, and the camera's own thumbnail files are left out of your backup.</p></details>
+        <details><summary>Do I need DaVinci Resolve?</summary><p>No. Resolve is optional; Offload is a backup app first. If you use Resolve Studio, Send to Resolve builds the project for you.</p></details>
+        <details><summary>Does Offload send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Offload sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
+        <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
+      </div>
+    </section>
+
+    <!-- What's new -->
+    <section class="updates" id="updates">
+      <div class="wrap narrow">
+        <header class="head">
+          <p class="eyebrow">What's new</p>
+          <h2>Patch notes</h2>
+          <p class="sub">Offload updates itself and shows these in the app. Straight from <a href="https://github.com/filibbus/Offload/releases" rel="noopener">GitHub Releases</a>.</p>
+        </header>
+        <div id="notes" class="notes"><p class="muted">Loading patch notes…</p></div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="download" id="download">
+      <div class="wrap">
+        <header class="head">
+          <h2>Back up your next card with Offload</h2>
+          <p class="sub" id="dl-sub">Pick the file for your computer.</p>
+        </header>
+        <div class="dl-grid" id="dl-grid">
+          <a class="dl" data-asset="mac-arm64" href="https://github.com/filibbus/Offload/releases">
+            <span class="os"></span><b>Mac</b><small>Apple silicon (M1 and later)</small><span class="file">.dmg</span>
+          </a>
+          <a class="dl" data-asset="mac-x64" href="https://github.com/filibbus/Offload/releases">
+            <span class="os"></span><b>Mac</b><small>Intel</small><span class="file">.dmg</span>
+          </a>
+          <a class="dl" data-asset="win" href="https://github.com/filibbus/Offload/releases">
+            <span class="os win"></span><b>Windows</b><small>Windows 10 and 11</small><span class="file">.exe</span>
+          </a>
+        </div>
+        <details class="first-run">
+          <summary>Opening it the first time</summary>
+          <p>Offload isn't signed with an Apple or Microsoft certificate yet, so your computer asks once:</p>
+          <ul>
+            <li><b>Mac:</b> open the DMG and drag Offload into Applications. If macOS says it can't check the app, go to <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li>
+            <li><b>Windows:</b> if SmartScreen says "Windows protected your PC", click <b>More info › Run anyway</b>.</li>
+          </ul>
+          <p>After that, Offload keeps itself up to date.</p>
+        </details>
+        <div class="fb">
+          <span>Found a bug or have an idea?</span>
+          <a class="btn ghost small" href="https://github.com/filibbus/Offload/issues/new?template=bug_report.yml" rel="noopener">Report a bug</a>
+          <a class="btn ghost small" href="https://github.com/filibbus/Offload/issues/new?template=feature_request.yml" rel="noopener">Suggest an idea</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand small"><img src="images/icon.png" alt="" width="20" height="20" />Offload</span>
+      <span class="muted">Verified card backup for Mac and Windows.</span>
+      <span class="grow"></span>
+      <a href="https://github.com/filibbus/Offload" rel="noopener">GitHub</a>
+      <a href="https://github.com/filibbus/Offload/releases" rel="noopener">Releases</a>
+      <a href="https://github.com/filibbus/Offload/blob/HEAD/CHANGELOG.md" rel="noopener">Changelog</a>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
