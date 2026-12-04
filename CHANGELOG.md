@@ -8,6 +8,9 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Fixed
+- Recorder audio that was on a camera card (a RØDE recording copied onto the Sony card, say) now goes into the recorder's bin in Resolve instead of the camera's.
+
 ## [0.3.0-beta.5] - 2026-12-04
 
 ### Added

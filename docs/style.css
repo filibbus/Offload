@@ -126,6 +126,7 @@ section { padding: 96px 0; }
 .resolve .head .sub { margin-left: auto; margin-right: auto; }
 .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; text-align: left; }
 .ticks.cols { grid-template-columns: repeat(3, 1fr); max-width: 960px; margin: 0 auto; }
+.resolve-shot { max-width: 960px; margin: 40px auto 0; text-align: left; }
 .ticks li { position: relative; padding: 16px 18px 16px 50px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); font-weight: 500; }
 .ticks li::before { content: "✓"; position: absolute; left: 16px; top: 16px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: var(--ok); background: rgba(60, 207, 122, .14); }
 .chips { list-style: none; padding: 0; margin: 34px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 900px; }
