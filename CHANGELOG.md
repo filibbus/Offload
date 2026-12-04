@@ -8,6 +8,19 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.3.0-beta.5] - 2026-12-04
+
+### Added
+- **More cinema cameras.** RED (KOMODO, KOMODO-X, V-RAPTOR), ARRI (ALEXA 35, 265, Mini LF, Mini, AMIRA), Sony VENICE and VENICE 2, Canon C500 II, C300 II, C200, C100 II and C50, Nikon ZR, Fujifilm GFX ETERNA 55, more Blackmagic (Pocket 6K and 6K G2, PYXIS 6K, URSA Cine 12K LF, URSA Mini Pro), Panasonic LUMIX S1 II, S1R II, S5, GH5 family, BS1H and BGH1, DJI Ronin 4D, Insta360, and Atomos and Blackmagic external recorders, plus more audio recorders (Sound Devices 833/888, Zoom H5studio, Tascam Portacapture X8, Deity PR-2, DJI Mic Mini).
+- **Cinema RAW cards are recognised.** RED R3D, ARRIRAW (.ari/.arx), Nikon N-RAW (.nev) and Canon Cinema RAW Light (.crm) cards are backed up as footage and named by brand straight away.
+- **Send to Lightroom.** Photos from a backup can go straight into Lightroom Classic through a small Offload plug-in (Settings › Lightroom Classic › Install). They're added where Offload put them, with no second copy, in a collection under Offload › Business › Client › shoot (or Offload › Personal), with JPEGs stacked under their raw and keywords for the shoot, client and camera that stay out of exports. Turn on Send photos to Lightroom after each backup, or use Send to Lightroom on a shoot. If Lightroom is closed, the photos are added the next time it opens.
+
+### Improved
+- **Send to Resolve puts clips in bins only.** No timeline is made unless you tick **Also make a Dailies timeline** in the Send to Resolve window (or turn it on in Settings). Clips are filed in Footage › Camera › Card and Audio › Recorder as before.
+- **Choose how audio syncs each time you send:** timecode, waveform, timecode then waveform, or not at all. Synced audio is attached to each clip in its bin. Add the recorder's files right from the Send to Resolve window with **Add recorded audio…**: they're copied into the shoot and checked, then synced when you send.
+- **Custom timeline resolution.** Type any size, alongside the usual presets and your footage's own format.
+- Offload no longer changes the resolution or frame rate of a Resolve project it made earlier, even one that only has bins so far.
+
 ## [0.3.0-beta.4] - 2026-12-04
 
 ### Improved

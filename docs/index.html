@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Offload — camera card backup</title>
-  <meta name="description" content="Plug in a camera card and Offload copies every new file, checks each copy byte for byte, files it by client and shoot, and hands the footage to DaVinci Resolve. For Mac and Windows." />
+  <meta name="description" content="Plug in a camera card and Offload copies every new file, checks each copy byte for byte, files it by client and shoot, and hands footage to DaVinci Resolve and photos to Lightroom Classic. For Mac and Windows." />
   <meta name="theme-color" content="#0e0e10" />
   <meta property="og:title" content="Offload — camera card backup" />
-  <meta property="og:description" content="Copy, verify and organise camera cards on Mac and Windows. Sends footage straight to DaVinci Resolve." />
+  <meta property="og:description" content="Copy, verify and organise camera cards on Mac and Windows. Sends footage to DaVinci Resolve and photos to Lightroom Classic." />
   <meta property="og:image" content="images/card.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="favicon.png" />
@@ -47,7 +47,7 @@
         <ul class="proof">
           <li><b>SHA-256</b><span>on every copy</span></li>
           <li><b>2 drives</b><span>at once, card read once</span></li>
-          <li><b>77 cameras</b><span>recognised from the files</span></li>
+          <li><b>140+ cameras</b><span>RED, ARRI, Sony, Canon, Blackmagic…</span></li>
           <li><b>0 writes</b><span>to your card, ever</span></li>
         </ul>
       </div>
@@ -97,7 +97,7 @@
           <div class="copy">
             <span class="n">4</span>
             <h3>Start editing</h3>
-            <p>Send the shoot to DaVinci Resolve and the project is built for you, proxies linked and audio synced. Or find any clip later by searching what you remember about it.</p>
+            <p>Send the footage to DaVinci Resolve and the project is built for you: bins per camera and card, proxies linked, recorder audio synced. Send the photos to Lightroom Classic. Or find any clip later by searching what you remember about it.</p>
             <a class="link" href="#resolve">What Resolve gets →</a>
           </div>
           <figure class="shot"><img src="images/shoots.jpg" width="1800" height="1175" loading="lazy" alt="The Shoots list grouped by client, with a thumbnail strip, Reports, Make proxies and Send to Resolve per shoot" /></figure>
@@ -122,10 +122,10 @@
           <article><div class="ic">▶</div><h3>Proxies in the background</h3><p>1080p ProRes Proxy or H.264, made from the backup so the card can go back in the camera.</p></article>
           <article><div class="ic">☁</div><h3>Cloud copy</h3><p>A third copy to Backblaze B2, Wasabi, Cloudflare R2, S3 or any S3-compatible storage.</p></article>
           <article><div class="ic">Aa</div><h3>Rename if you like</h3><p>Optional names like <code>{date}_{shoot}_{clip}</code>. Sony XML and other sidecars follow their clip.</p></article>
-          <article><div class="ic">⏏</div><h3>Lives in the menu bar</h3><p>Back up, watch progress and eject from the menu bar on Mac or the tray on Windows.</p></article>
+          <article><div class="ic">◎</div><h3>Cinema RAW cards</h3><p>RED R3D, ARRIRAW, Blackmagic RAW, Canon Cinema RAW Light and Nikon N-RAW are backed up and named by camera.</p></article>
           <article><div class="ic">☾</div><h3>Survives the unexpected</h3><p>Drive full, card pulled, power cut: Offload stops cleanly and finishes into the same folder next time.</p></article>
           <article><div class="ic">🔒</div><h3>Read-only on cards</h3><p>Never writes to, renames or deletes anything on a card. Your library stays on your computer.</p></article>
-          <article><div class="ic">↻</div><h3>Updates itself</h3><p>New versions install in the background, with patch notes before and after.</p></article>
+          <article><div class="ic">▣</div><h3>Photos to Lightroom</h3><p>Photo cards go straight into Lightroom Classic: added in place, a collection per shoot, raw and JPEG stacked.</p></article>
         </div>
       </div>
     </section>
@@ -147,19 +147,19 @@
       <div class="wrap">
         <header class="head">
           <p class="eyebrow">DaVinci Resolve</p>
-          <h2>From card to timeline in one click</h2>
-          <p class="sub">Send to Resolve asks for the project name, timeline resolution and frame rate (your footage's own are picked for you), then builds:</p>
+          <h2>From card to Resolve in one click</h2>
+          <p class="sub">Send to Resolve asks for the project name, timeline resolution (your footage's own, a preset, or any custom size), frame rate and how to sync audio, then builds:</p>
         </header>
         <ul class="ticks cols">
           <li>Bins per camera and card, with reel names</li>
           <li>Proxies linked automatically</li>
-          <li>Timecode audio synced to the camera clips</li>
-          <li>A Dailies timeline in shooting order</li>
-          <li>Optional LUT on log footage</li>
+          <li>Recorder audio synced by timecode or waveform, your choice</li>
+          <li>Clips in bins only, so your timelines stay yours</li>
+          <li>Optional Dailies timeline and LUT on log footage</li>
           <li>Deliver set to the shoot's Exports folder</li>
         </ul>
         <ul class="chips">
-          <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series &amp; H6</li><li>Tascam DR-10L</li><li>Sound Devices MixPre</li><li>any Broadcast WAV recorder</li>
+          <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series, H6 &amp; H5studio</li><li>Tascam DR-10L &amp; Portacapture X8</li><li>Sound Devices MixPre, 833 &amp; 888</li><li>Deity PR-2</li><li>any Broadcast WAV recorder</li>
         </ul>
       </div>
     </section>
@@ -171,7 +171,7 @@
           <div>
             <p class="eyebrow">Price</p>
             <h2>Free while in beta</h2>
-            <p class="sub">Every feature, on as many Macs and PCs as you like. No account, no sign-in, nothing sent anywhere unless you turn on cloud copy.</p>
+            <p class="sub">Every feature, on as many Macs and PCs as you like. No account, no sign-in, and nothing sent anywhere unless you turn on cloud copy or crash reports.</p>
           </div>
           <a class="btn primary big" href="#download">Get Offload</a>
         </div>
@@ -188,8 +188,9 @@
         <details><summary>Does Offload change anything on my card?</summary><p>No. It only reads. It never writes, renames or deletes anything on a card, and its thumbnails and file details are kept on your computer. Formatting the card stays your job, in the camera.</p></details>
         <details><summary>How do I know the copy is good?</summary><p>After copying, Offload reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
         <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Offload stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
-        <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. 77 cameras from Sony, Canon, Fujifilm, Panasonic, Nikon, Blackmagic, DJI and GoPro are recognised by name from their files, and the camera's own thumbnail files are left out of your backup.</p></details>
-        <details><summary>Do I need DaVinci Resolve?</summary><p>No. Resolve is optional; Offload is a backup app first. If you use Resolve Studio, Send to Resolve builds the project for you.</p></details>
+        <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. Over 140 cameras and recorders are recognised, from RED, ARRI, Sony (including VENICE and the FX line), Canon's C-series and EOS R, Blackmagic, Panasonic, Nikon, Fujifilm, DJI, GoPro, Insta360 and Atomos. Most are named from their own files; for a few, like RED, Offload knows the brand from the R3D files and you pick the model once. The camera's own thumbnail files are left out of your backup.</p></details>
+        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Offload is a backup app first. If you use Resolve Studio, Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Offload plug-in adds your photos to the catalog where Offload saved them, with no second copy.</p></details>
+        <details><summary>How do I sync audio from a separate recorder?</summary><p>Back up the recorder's card (or a folder of its files) into the same shoot, like a camera card. When you send the shoot to Resolve, choose timecode, waveform, or timecode then waveform, and the audio is attached to each clip in its bin. Timecode needs a recorder that writes it, like RØDE Wireless PRO, Deity or Zoom F-series; waveform works with any recorder as long as the camera recorded scratch audio.</p></details>
         <details><summary>Does Offload send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Offload sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
         <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
       </div>
