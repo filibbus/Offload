@@ -8,6 +8,12 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.3.0-beta.4] - 2026-12-04
+
+### Improved
+- **Crash reports now reach the developer.** Earlier betas asked whether they could send crash reports but had nowhere to send them. If you said yes (or say yes in **Settings › Updates and feedback**), errors and crashes from this version on are reported, with paths and names removed as before, so they can be fixed quickly.
+- Downloads, patch notes and bug reports now live at github.com/filibbus/Offload. Updates keep arriving on their own; nothing for you to do.
+
 ## [0.3.0-beta.3] - 2026-12-03
 
 ### Improved
