@@ -8,6 +8,9 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Improved
+- Settings › Lightroom Classic now says to turn off Lightroom's own import dialog for memory cards, so Lightroom can't import and eject a card before Offload has backed it up.
+
 ### Fixed
 - Recorder audio that was on a camera card (a RØDE recording copied onto the Sony card, say) now goes into the recorder's bin in Resolve instead of the camera's.
 
