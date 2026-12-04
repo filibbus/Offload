@@ -8,6 +8,18 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.3.0-beta.7] - 2026-12-04
+
+### Added
+
+- Beta codes are now activated online once per computer: each code works on one Mac and one PC. Settings › Updates and feedback › Sign out of this Mac/PC moves it to another computer. Offload checks in about once a week and keeps working offline for 30 days. Already testing? Nothing to do: Offload checks your code once in the background (it only needs the internet once within 30 days).
+- Settings › Testers (owner's alpha only): type a tester's name and email, make their beta code, then email it from your mail app or copy the message. Every tester's row lets you add or change their email and send or copy the invite again. Shows every tester and whether their code is still active.
+- Invites now link to the download section of the website.
+
+### Fixed
+
+- On first launch, the crash-report question waits until you've entered your beta code (and until a required update is installed), so a new tester gets one thing to do at a time.
+
 ## [0.3.0-beta.6] - 2026-12-04
 
 **Required update.** Older versions stop backing up until you update. Offload now needs your personal beta code; ask for one if you haven't got it.
