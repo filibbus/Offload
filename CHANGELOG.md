@@ -8,6 +8,12 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.4.1-beta.1] - 2026-12-05
+
+### Improved
+
+- Groundwork for features coming soon. Nothing you use changes in this update: your shoots, settings and backups work as before.
+
 ## [0.4.0-beta.1] - 2026-12-05
 
 ### Added
