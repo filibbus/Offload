@@ -8,7 +8,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
-## [0.4.1-beta.2] - 2026-12-05
+## [0.4.1-beta.3] - 2026-12-05
 
 ### Improved
 
