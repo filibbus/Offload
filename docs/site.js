@@ -1,4 +1,4 @@
-// Offload website: fills the download buttons and patch notes from GitHub Releases.
+// Wharf website (was Offload): fills the download buttons and patch notes from GitHub Releases.
 // If GitHub can't be reached (or the hourly API limit is hit), every button still links to the Releases page.
 (() => {
   const REPO = 'filibbus/Offload';
@@ -82,8 +82,8 @@
       hero.href = asset.browser_download_url;
       hero.textContent = os === 'win' ? 'Download for Windows' : 'Download for Mac';
       $('#hero-fine').textContent = os === 'win'
-        ? `Offload ${v} for Windows 10 and 11 · ${mb(asset.size)}${beta ? ' · Free while in beta' : ''}`
-        : `Offload ${v} for Apple silicon Macs · ${mb(asset.size)} · Intel Mac? See all downloads below`;
+        ? `Wharf ${v} for Windows 10 and 11 · ${mb(asset.size)}${beta ? ' · Free while in beta' : ''}`
+        : `Wharf ${v} for Apple silicon Macs · ${mb(asset.size)} · Intel Mac? See all downloads below`;
     }
   }
 

@@ -10,11 +10,23 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ### Added
 
-- Multi-day shoots. When you start a shoot, choose One-off or Multi-day. A multi-day shoot sorts footage into Day 1, Day 2… folders (by day then camera, by day only, or by camera only), and stays selected for each card until you wrap it.
+- Offload is now called **Wharf**. Your shoots, settings, card log and backups stay exactly where they were, and Resolve projects and Lightroom collections keep their names. On a Mac, if Admin or your cloud copy asks for a key again after this update, enter it once. If your cloud copy is on, Wharf tells you, and uploads wait until you do.
+- A new app icon and menu bar icon for Wharf: a pier over the water, in the same orange.
+- Multi-day shoots. When you start a shoot, choose One-off or Multi-day. A multi-day shoot sorts footage into Day 1, Day 2… folders (by day then camera, by day only, or by camera only), and stays selected for each card until you wrap it. A new multi-day shoot starts on the first day of clips on the card, so a card that already has yesterday's footage starts at Day 1.
 - When a card has clips from more than one day, you can tick which days to back up. Days you leave out stay on the card, and the card log keeps it on "Don't format" and says which dates are still only on the card.
 - If a camera's clock looks wrong (1970, or a date in the future), Offload says so and lets you file the card under the right day.
 - A card you back up again later in the same shoot keeps its card number.
 - Settings › General: choose what happens when you plug in a card: open Offload, just notify you, or do nothing.
+
+### Improved
+
+- A new look, made for set: near-black, high contrast, numbers and timecode in a monospace font. The card screen opens with a slate (card number, camera, new clips, runtime, size), a bar showing what's backed up against what's new, and a clip log of every new clip with its timecode, length and format. Switch it to a grid of frames with List / Grid.
+- Back up now lives in a bar along the bottom of the card screen, with what it will copy and where it goes. It stays on screen at every window size. While a card copies, the bar shows progress and Stop; when it's done, Eject and Show in Finder.
+- Every screen fits the window: make it as small as 760 × 560 or as big as your monitor and nothing scrolls sideways. The sidebar folds to icons by itself in narrow windows.
+- Each card in the sidebar has a tally light: red while footage is only on the card, amber while it copies, green when it's all backed up.
+- The app always uses its dark look now, like Resolve and Premiere. The Light / Dark setting is gone.
+- The menu bar window has the same look as the app: near-black, monospace numbers, a tally light for each card and the red Back up button.
+- Screens, cards, pop-ups and the bottom bar now slide in with a quick fade (under a fifth of a second). Nothing moves while a card is copying. If you've turned on Reduce motion, they appear instantly.
 
 ## [0.3.0-beta.8] - 2026-12-05
 
