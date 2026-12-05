@@ -8,21 +8,33 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
-### Changed
+### Added
 
-- The beta check-in now also sends the day of your last backup (only the date, nothing about the files), so the developer can see who's using the beta. After a backup, Offload checks in at most once a day.
+- Multi-day shoots. When you start a shoot, choose One-off or Multi-day. A multi-day shoot sorts footage into Day 1, Day 2… folders (by day then camera, by day only, or by camera only), and stays selected for each card until you wrap it.
+- When a card has clips from more than one day, you can tick which days to back up. Days you leave out stay on the card, and the card log keeps it on "Don't format" and says which dates are still only on the card.
+- If a camera's clock looks wrong (1970, or a date in the future), Offload says so and lets you file the card under the right day.
+- A card you back up again later in the same shoot keeps its card number.
+- Settings › General: choose what happens when you plug in a card: open Offload, just notify you, or do nothing.
+
+### Fixed
+
+- The Back up button in the main window didn't start a backup ("c is not defined"). Scan again and Eject on the card screen had the same problem.
+
+## [0.3.0-beta.8] - 2026-12-05
 
 ### Improved
 
 - Settings is now one page you scroll through. The categories stay down the left: click one to jump to it, and the one you're reading is highlighted as you scroll.
-- After an update, a small bar at the top says which version you're on, with a What's new button, instead of opening the full patch notes over your work.
 - The sidebar shows backup speed next to the percentage (e.g. "Backing up · 45% · 120 MB/s"), so you can see it from any screen.
+- After an update, a small bar at the top says which version you're on, with a What's new button, instead of opening the full patch notes over your work.
 
 ### Fixed
 
-- On the Mac, the folded sidebar now lines up under the window buttons.
+- The beta code countdown now counts the days left correctly.
 
-- The beta code countdown counted one day too many (a code ending on the 6th said "3 days" on the 4th). It now counts calendar days and says "today" on the last day.
+### Changed
+
+- The beta check-in now also sends the day of your last backup (only the date, nothing about your files), so I can see who's using the beta. After a backup, Offload checks in at most once a day.
 
 ## [0.3.0-beta.7] - 2026-12-04
 
