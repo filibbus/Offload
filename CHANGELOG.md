@@ -8,6 +8,14 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Added
+- **FTP from camera: live preview** (alpha). Photos appear on the FTP page as they arrive from the camera; click one to see it large. **End FTP session** stops the server once everything has arrived and been verified, wraps the shoot and offers Send to Lightroom.
+- **Export from Lightroom into the shoot.** After updating the Lightroom plug-in (Settings › Lightroom Classic › Update, then reopen Lightroom), the Export dialog has Export To › Wharf: Export to the Shoot. Each photo goes into its own shoot's Exports › Lightroom folder, with Lightroom's usual size, format and quality, so deliveries sit next to the backup. Photos from several shoots go to each one's folder; an optional subfolder (Web, Print) keeps versions apart; existing exports are kept unless you choose to overwrite. Photos that aren't in a Wharf shoot, or whose drive isn't connected, ask you where to go instead of guessing.
+- **Roll names and camera letters.** Cards are now named the way DITs and editors name them: A001, A002 for the first camera, B001 for the next. Each camera gets a letter the first time it's backed up into a shoot (change it on the Shoots page, or give a camera in your kit a letter before its first card), and a card backed up again into the same shoot keeps its roll. The roll shows on the card screen, in the destination path, the card log, the backup report, the menu bar and as the reel name in Resolve. Only new shoots use roll folders (Footage/Sony FX3/A001 - label); shoots you already have keep their Card 01 folders, and nothing on your drives is moved or renamed.
+
+### Improved
+- Settings and the FTP page are shorter: the long explanations and the camera how-to fold into dropdowns.
+
 ## [0.4.1-beta.3] - 2026-12-05
 
 ### Improved
