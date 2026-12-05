@@ -82,7 +82,7 @@
       hero.href = asset.browser_download_url;
       hero.textContent = os === 'win' ? 'Download for Windows' : 'Download for Mac';
       $('#hero-fine').textContent = os === 'win'
-        ? `Wharf ${v} for Windows 10 and 11 · ${mb(asset.size)}${beta ? ' · Free while in beta' : ''}`
+        ? `Wharf ${v} for Windows 10 and 11 · ${mb(asset.size)}${beta ? ' · Free to back up' : ''}`
         : `Wharf ${v} for Apple silicon Macs · ${mb(asset.size)} · Intel Mac? See all downloads below`;
     }
   }
