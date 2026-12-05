@@ -8,6 +8,8 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.4.0-beta.1] - 2026-12-05
+
 ### Added
 
 - Offload is now called **Wharf**. Your shoots, settings, card log and backups stay exactly where they were, and Resolve projects and Lightroom collections keep their names. On a Mac, if Admin or your cloud copy asks for a key again after this update, enter it once. If your cloud copy is on, Wharf tells you, and uploads wait until you do.
