@@ -16,10 +16,6 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 - A card you back up again later in the same shoot keeps its card number.
 - Settings › General: choose what happens when you plug in a card: open Offload, just notify you, or do nothing.
 
-### Fixed
-
-- The Back up button in the main window didn't start a backup ("c is not defined"). Scan again and Eject on the card screen had the same problem.
-
 ## [0.3.0-beta.8] - 2026-12-05
 
 ### Improved
@@ -30,6 +26,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ### Fixed
 
+- The Back up button in the main window works again. In beta.6 and beta.7 it didn't start a backup ("c is not defined"), and Scan again and Eject on the card screen had the same problem. Backing up from the menu bar wasn't affected.
 - The beta code countdown now counts the days left correctly.
 
 ### Changed
