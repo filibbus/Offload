@@ -8,6 +8,22 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Changed
+
+- The beta check-in now also sends the day of your last backup (only the date, nothing about the files), so the developer can see who's using the beta. After a backup, Offload checks in at most once a day.
+
+### Improved
+
+- Settings is now one page you scroll through. The categories stay down the left: click one to jump to it, and the one you're reading is highlighted as you scroll.
+- After an update, a small bar at the top says which version you're on, with a What's new button, instead of opening the full patch notes over your work.
+- The sidebar shows backup speed next to the percentage (e.g. "Backing up · 45% · 120 MB/s"), so you can see it from any screen.
+
+### Fixed
+
+- On the Mac, the folded sidebar now lines up under the window buttons.
+
+- The beta code countdown counted one day too many (a code ending on the 6th said "3 days" on the 4th). It now counts calendar days and says "today" on the last day.
+
 ## [0.3.0-beta.7] - 2026-12-04
 
 ### Added
