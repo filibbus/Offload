@@ -21,7 +21,7 @@
   <main class="legal wrap">
     <p class="eyebrow">Privacy</p>
     <h1>Your footage stays yours</h1>
-    <p class="sub">Wharf is a backup app that runs on your computer. It has no account and no analytics. This page lists every time it connects to the internet, and what goes with it.</p>
+    <p class="sub">Wharf is a backup app that runs on your computer. It has no account and no analytics. This page lists every time it connects to the internet, and what goes with it, and what the website's beta sign-up form collects.</p>
     <p class="updated">Last updated 17 December 2026 · applies to Wharf 0.4 and later</p>
 
     <h2>The short version</h2>
@@ -40,14 +40,14 @@
     <h3>1. Update checks (always)</h3>
     <p>Every few hours Wharf asks GitHub (api.github.com) for the latest release, and downloads it from GitHub if you update. The request says which version of Wharf you have. As with any website, GitHub sees your IP address; <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">its privacy statement</a> applies. Nothing else is sent.</p>
 
-    <h3>2. Pro codes (only if you enter one)</h3>
+    <h3 id="codes">2. Pro codes (only if you enter one)</h3>
     <p>Backing up needs no code. If you enter a beta or crew code to unlock Pro, Wharf checks it with Wharf's licence server, run on Cloudflare. It sends:</p>
     <ul>
       <li>the code;</li>
       <li>a random ID made for this computer when you first enter a code (not your computer's name or serial number);</li>
       <li>whether it's a Mac or Windows computer, and your Wharf version.</li>
     </ul>
-    <p>While you have a code, Wharf checks in about once a week (at most once a day, after a new backup) and also sends the <b>date</b> of your last backup (the date only, nothing about what was backed up). This shows whether testers are actually using the app. The server keeps, for each code: the name and email address the developer gave the code when it was made, and each computer's random ID, type, Wharf version, when it was first and last seen and its last backup date. Signing out of a code in Wharf removes that computer from it.</p>
+    <p>While you have a code, Wharf checks in about once a week (at most once a day, after a new backup) and also sends the <b>date</b> of your last backup (the date only, nothing about what was backed up). This shows whether testers are actually using the app. The server keeps, for each code: the name and email address the developer gave the code when it was made (or that you gave in the website's sign-up form), and each computer's random ID, type, Wharf version, when it was first and last seen and its last backup date. Signing out of a code in Wharf removes that computer from it.</p>
 
     <h3>3. Crash reports (only if you turn them on)</h3>
     <p>When Wharf hits an error or crashes, it sends a report to Sentry, a crash-reporting service, stored in its EU data region. A report contains:</p>
@@ -74,11 +74,21 @@
     <h2>This website</h2>
     <p>The site is hosted on GitHub Pages and uses no cookies, analytics or trackers. To show the latest version on the download buttons, your browser asks GitHub for the latest release. GitHub, as the host, may log visits; see its privacy statement.</p>
 
+    <h3 id="beta">The "Get a free Pro beta code" form</h3>
+    <p>If you ask for a beta code, the form sends what you typed to Wharf's licence server, run on Cloudflare:</p>
+    <ul>
+      <li>your <b>name</b> and <b>email address</b>;</li>
+      <li>your answer to "What do you shoot?", if you give one.</li>
+    </ul>
+    <p>They're used only to decide on your request, send you a code and contact you about the beta, never for marketing lists, and never sold or shared. The developer reads each request and either approves it, which makes your code, or declines it, which deletes the request straight away. A request that hasn't been answered after 90 days is deleted. If you're sent a code, your name, email and answer are kept with it as described under <a href="#codes">Pro codes</a> above, until the beta ends or you ask for them to be deleted. Your code is emailed from the developer's own mailbox (Google Gmail).</p>
+    <p>To stop spam, the server counts requests per network for an hour using a one-way hash of your IP address. The IP address itself is never stored, and the counts are deleted within a few hours. The form sets no cookies.</p>
+    <p>The legal basis is your consent, given by sending the form. You can withdraw it at any time by emailing <a href="mailto:support@wharf.video">support@wharf.video</a>, and we'll delete what you sent.</p>
+
     <h2>Your choices and rights</h2>
     <ul>
       <li>Turn crash reports and performance stats on or off at any time in <b>Settings › Updates and feedback</b>. Turning a switch off stops sending straight away, including reports waiting to be sent.</li>
       <li>Crash reports carry no name, account or user ID, so they can't usually be linked back to you. If you want one deleted, tell us roughly when it happened and your Wharf version, and we'll find and remove it.</li>
-      <li>If you have a code and want your name, email and computer records deleted from the licence server, ask and we'll delete them. Wharf keeps backing up without a code.</li>
+      <li>If you have a code, or asked for one, and want your name, email and computer records deleted from the licence server, ask and we'll delete them. Wharf keeps backing up without a code.</li>
       <li>Under UK and EU data protection law you can ask what data is held about you, and ask for it to be corrected or deleted. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">Information Commissioner's Office</a>.</li>
     </ul>
 

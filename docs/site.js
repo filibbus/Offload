@@ -121,4 +121,37 @@
       fillNotes(releases);
     })
     .catch(offline);
+
+  // "Get a free Pro beta code": sends the request to the licence server, where it waits for the owner.
+  // text/plain keeps it a simple request (no preflight); the server reads JSON either way.
+  const SIGNUP = 'https://wharf-licences.wharfapp.workers.dev/v1/signup';
+  const form = $('#beta-form');
+  if (form) {
+    const shown = Date.now();
+    const status = $('#beta-status');
+    const say = (text, cls = '') => { status.textContent = text; status.className = `form-note ${cls}`; };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = form.elements;
+      const name = f.name.value.trim();
+      const email = f.email.value.trim();
+      if (!name) { say('Please give your name.', 'err'); f.name.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say("That email address doesn't look right.", 'err'); f.email.focus(); return; }
+      const button = form.querySelector('button[type=submit]');
+      button.disabled = true; say('Sending…');
+      try {
+        const res = await fetch(SIGNUP, {
+          method: 'POST',
+          headers: { 'content-type': 'text/plain;charset=UTF-8' },
+          body: JSON.stringify({ name, email, shoots: f.shoots.value.trim(), website: f.website.value, elapsed: Date.now() - shown }),
+        });
+        const body = await res.json().catch(() => null);
+        if (!res.ok) throw new Error(body?.error?.message || 'Something went wrong. Please try again, or email support@wharf.video.');
+        form.reset();
+        say("Thanks, your request is in. You'll get an email with your code, usually within a couple of days (check spam if it hasn't arrived). Backing up is free in the meantime.", 'ok');
+      } catch (err) {
+        say(err instanceof TypeError ? "Couldn't send. Check your connection and try again, or email support@wharf.video." : err.message, 'err');
+      } finally { button.disabled = false; }
+    });
+  }
 })();
