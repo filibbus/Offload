@@ -18,6 +18,10 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 ### Improved
 - Settings and the FTP page are shorter: the long explanations and the camera how-to fold into dropdowns.
 
+### Fixed
+- Send to Resolve no longer gets stuck on "Opening project" when Resolve has an empty, never-saved Untitled Project open. If that project has work in it, Wharf leaves it alone and asks you to save it first.
+- When Resolve is showing a message of its own, such as a software update, Send to Resolve waits up to a minute for you to close it, then says that's what is in the way instead of "Is another project busy?".
+
 ## [0.4.1-beta.3] - 2026-12-05
 
 ### Improved
