@@ -6,20 +6,28 @@ available and again after it installs. Newest first.
 How to write them: put changes under **Unreleased** as you go, grouped as Added, Improved and Fixed.
 `npm run release -- patch` (or `minor`, or an exact version) turns them into the next version's notes.
 
-## [Unreleased]
+## Alpha only (not in a release yet)
 
-### Added
-- **Free and Pro.** Wharf now backs up cards with no code: verified copies, a second drive, filing by client and shoot, the card log, search and "safe to format" are free. A code from the owner unlocks **Pro**: Send to Resolve, Lightroom, proxies, backup reports, cloud copy and rename on backup. Pro features show a Pro tag until unlocked, and a code that runs out only pauses Pro; backups never stop.
-- **Status plaque** above Settings shows what this copy is: Free, Pro · Beta tester, Pro · Crew or Owner. On Free it opens the code screen.
+<!-- In the owner's and crew alpha builds only. Move a line into Unreleased once the owner has tested
+it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
+
 - **FTP from camera: live preview** (alpha). Photos appear on the FTP page as they arrive from the camera; click one to see it large. **End FTP session** stops the server once everything has arrived and been verified, wraps the shoot and offers Send to Lightroom.
 - **Export from Lightroom into the shoot** (alpha). After updating the Lightroom plug-in (Settings › Lightroom Classic › Update, then reopen Lightroom), the Export dialog has Export To › Wharf: Export to the Shoot. Each photo goes into its own shoot's Exports › Lightroom folder, with Lightroom's usual size, format and quality, so deliveries sit next to the backup. Photos from several shoots go to each one's folder; an optional subfolder (Web, Print) keeps versions apart; existing exports are kept unless you choose to overwrite. Photos that aren't in a Wharf shoot, or whose drive isn't connected, ask you where to go instead of guessing.
 - **Roll names and camera letters** (alpha). Cards are now named the way DITs and editors name them: A001, A002 for the first camera, B001 for the next. Each camera gets a letter the first time it's backed up into a shoot (change it on the Shoots page, or give a camera in your kit a letter before its first card), and a card backed up again into the same shoot keeps its roll. The roll shows on the card screen, in the destination path, the card log, the backup report, the menu bar and as the reel name in Resolve. Only new shoots use roll folders (Footage/Sony FX3/A001 - label); shoots you already have keep their Card 01 folders, and nothing on your drives is moved or renamed.
+
+## [Unreleased]
+
+## [0.4.2-beta.1] - 2026-12-17
+
+### Added
+- **Free and Pro.** Wharf now backs up cards with no code: verified copies, a second drive, filing by client and shoot, the card log, search and "safe to format" are free. A code from the owner unlocks **Pro**: Send to Resolve, Lightroom, proxies, backup reports, cloud copy and rename on backup. Pro features show a Pro tag until unlocked, and a code that runs out only pauses Pro; backups never stop. If you already have a beta code, you're on Pro and nothing changes for you.
+- **Status plaque** above Settings shows what this copy is: Free, Pro · Beta tester, Pro · Crew or Owner. On Free it opens the code screen.
 
 ### Improved
 - New shoots go under a **Wharf** folder in Resolve's Project Manager, and a Wharf collection set and keywords in Lightroom. Shoots you already have stay under Offload, so sending one again still opens its existing project and collection.
 - The Lightroom plug-in is called Wharf in Lightroom (Plug-in Manager, and Library › Plug-in Extras › Add Photos from Wharf Now). Update it from Settings › Lightroom Classic, then reopen Lightroom.
 - The website has a privacy page listing every time Wharf connects to the internet and what it sends.
-- Settings and the FTP page are shorter: the long explanations and the camera how-to fold into dropdowns.
+- Settings is shorter: the long explanations fold into dropdowns.
 
 ### Fixed
 - "About this drive" for a folder you added (a recorder export, a drone download) shows the drive it's on, instead of "Asking the system about this media…" for ever.
