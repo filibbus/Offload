@@ -186,7 +186,7 @@ section { padding: 96px 0; }
 /* Footer */
 .foot { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 14px; }
 .foot-in { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.foot .grow { flex: 1; }
+.foot .grow, .nav .grow { flex: 1; }
 .foot a { color: var(--muted); text-decoration: none; }
 .foot a:hover { color: var(--text); }
 
@@ -212,3 +212,15 @@ section { padding: 96px 0; }
   .how { padding-top: 72px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .dl, .grid article { transition: none; } }
+
+/* Privacy and other text pages */
+.legal { max-width: 760px; padding: 72px 0 96px; }
+.legal h1 { font-size: clamp(34px, 5vw, 52px); font-weight: 700; }
+.legal h2 { font-size: 26px; margin: 48px 0 12px; }
+.legal h3 { font-size: 18px; margin: 28px 0 8px; }
+.legal p, .legal li { color: var(--muted); font-size: 16px; line-height: 1.65; }
+.legal b { color: var(--text); font-weight: 600; }
+.legal ul { padding-left: 20px; }
+.legal li { margin: 6px 0; }
+.legal a { color: var(--accent-2); }
+.legal .updated { font-size: 14px; margin-top: 18px; }

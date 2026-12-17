@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy — Wharf</title>
+  <meta name="description" content="What Wharf sends, what it never sends, and how to turn it off." />
+  <meta name="theme-color" content="#0e0e10" />
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="28" height="28" />Wharf</a>
+      <span class="grow"></span>
+      <a class="btn primary small" href="index.html#download">Download</a>
+    </div>
+  </header>
+
+  <main class="legal wrap">
+    <p class="eyebrow">Privacy</p>
+    <h1>Your footage stays yours</h1>
+    <p class="sub">Wharf is a backup app that runs on your computer. It has no account and no analytics. This page lists every time it connects to the internet, and what goes with it.</p>
+    <p class="updated">Last updated 17 December 2026 · applies to Wharf 0.4 and later</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your footage, photos, file names, client and shoot names, settings and cloud keys <b>never leave your computer</b>, except for files you choose to upload to your own cloud storage.</li>
+      <li>Wharf checks GitHub for updates. If you enter a code to unlock Pro, it also checks the code with Wharf's licence server. Nothing else is sent unless you turn it on.</li>
+      <li>Crash reports and performance stats are off until you say yes, and can be turned off any time in <b>Settings › Updates and feedback</b>.</li>
+    </ul>
+
+    <h2>What stays on your computer</h2>
+    <p>Your library of shoots, clients and cameras, the record of which files are backed up, thumbnails, backup reports and the app's log are stored in Wharf's folder on your computer. Cloud secret keys are encrypted with your system's keychain. None of this is sent anywhere.</p>
+    <p>Send to Resolve and Send to Lightroom talk to those apps on your computer only. FTP from camera receives photos over your own network; nothing goes through the internet.</p>
+
+    <h2>Every time Wharf connects to the internet</h2>
+
+    <h3>1. Update checks (always)</h3>
+    <p>Every few hours Wharf asks GitHub (api.github.com) for the latest release, and downloads it from GitHub if you update. The request says which version of Wharf you have. As with any website, GitHub sees your IP address; <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">its privacy statement</a> applies. Nothing else is sent.</p>
+
+    <h3>2. Pro codes (only if you enter one)</h3>
+    <p>Backing up needs no code. If you enter a beta or crew code to unlock Pro, Wharf checks it with Wharf's licence server, run on Cloudflare. It sends:</p>
+    <ul>
+      <li>the code;</li>
+      <li>a random ID made for this computer when you first enter a code (not your computer's name or serial number);</li>
+      <li>whether it's a Mac or Windows computer, and your Wharf version.</li>
+    </ul>
+    <p>While you have a code, Wharf checks in about once a week (at most once a day, after a new backup) and also sends the <b>date</b> of your last backup (the date only, nothing about what was backed up). This shows whether testers are actually using the app. The server keeps, for each code: the name and email address the developer gave the code when it was made, and each computer's random ID, type, Wharf version, when it was first and last seen and its last backup date. Signing out of a code in Wharf removes that computer from it.</p>
+
+    <h3>3. Crash reports (only if you turn them on)</h3>
+    <p>When Wharf hits an error or crashes, it sends a report to Sentry, a crash-reporting service, stored in its EU data region. A report contains:</p>
+    <ul>
+      <li>the error message and where in Wharf's code it happened;</li>
+      <li>the last few hundred lines of Wharf's log, for working out the cause;</li>
+      <li>the Wharf version, your operating system and version, the kind of processor, and basic device details such as memory;</li>
+      <li>whether a session of the app ended in a crash, so crash rates can be measured.</li>
+    </ul>
+    <p>Before anything is sent, Wharf removes file and folder paths, web addresses, email addresses, your user and computer name, and the names of your clients, shoots and cards. Wharf doesn't send a user ID or ask Sentry to record your IP address. Sentry keeps reports for a limited time and then deletes them.</p>
+
+    <h3>4. Performance stats (only if you turn them on)</h3>
+    <p>After each backup, numbers only: how many files and bytes, how long it took, the speed, how long checking and reading the card took, the kind of card or drive (SD, CFexpress, USB…), the card's size, and why any files failed (for example "drive full"). They go to the same Sentry project. Nothing in them identifies you or your work.</p>
+
+    <h3>5. Cloud copy (only if you set it up)</h3>
+    <p>Files are uploaded straight from your computer to the storage you chose (Backblaze B2, Wasabi, Cloudflare R2, Amazon S3 or similar), using your own account and keys. They don't pass through Wharf or its developer, and that provider's privacy policy applies.</p>
+
+    <h3>6. AI assistant (only if you turn it on)</h3>
+    <p>The assistant lets an AI app on your computer, such as Claude, read your list of shoots and ask Wharf to do things. Wharf itself sends nothing to the internet for this: it only answers the AI app, on your computer. The AI app may send what it reads (for example shoot and client names) to its own provider, whose privacy policy applies. It's off unless you turn it on in Settings.</p>
+
+    <h3>7. Report a bug (only when you click it)</h3>
+    <p>This opens a new issue on GitHub in your browser, with your Wharf version and operating system filled in. If you choose to include the recent log, it's copied to your clipboard with paths and names removed, for you to paste. Nothing is sent until you post it, and GitHub issues are public.</p>
+
+    <h2>This website</h2>
+    <p>The site is hosted on GitHub Pages and uses no cookies, analytics or trackers. To show the latest version on the download buttons, your browser asks GitHub for the latest release. GitHub, as the host, may log visits; see its privacy statement.</p>
+
+    <h2>Your choices and rights</h2>
+    <ul>
+      <li>Turn crash reports and performance stats on or off at any time in <b>Settings › Updates and feedback</b>. Turning a switch off stops sending straight away, including reports waiting to be sent.</li>
+      <li>Crash reports carry no name, account or user ID, so they can't usually be linked back to you. If you want one deleted, tell us roughly when it happened and your Wharf version, and we'll find and remove it.</li>
+      <li>If you have a code and want your name, email and computer records deleted from the licence server, ask and we'll delete them. Wharf keeps backing up without a code.</li>
+      <li>Under UK and EU data protection law you can ask what data is held about you, and ask for it to be corrected or deleted. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">Information Commissioner's Office</a>.</li>
+    </ul>
+
+    <h2>Who we are</h2>
+    <p>Wharf is made by an independent developer in the United Kingdom, who is responsible for this data. Contact: <a href="mailto:support@wharf.video">support@wharf.video</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If Wharf starts sending anything new, this page and the patch notes will say so before it ships, and anything optional will stay off until you turn it on.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand small"><img src="images/icon.png" alt="" width="20" height="20" />Wharf</span>
+      <span class="muted">Verified card backup for Mac and Windows.</span>
+      <span class="grow"></span>
+      <a href="index.html">Home</a>
+      <a href="https://github.com/filibbus/Offload/releases" rel="noopener">Releases</a>
+    </div>
+  </footer>
+</body>
+</html>

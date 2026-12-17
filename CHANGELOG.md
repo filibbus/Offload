@@ -16,9 +16,13 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 - **Roll names and camera letters** (alpha). Cards are now named the way DITs and editors name them: A001, A002 for the first camera, B001 for the next. Each camera gets a letter the first time it's backed up into a shoot (change it on the Shoots page, or give a camera in your kit a letter before its first card), and a card backed up again into the same shoot keeps its roll. The roll shows on the card screen, in the destination path, the card log, the backup report, the menu bar and as the reel name in Resolve. Only new shoots use roll folders (Footage/Sony FX3/A001 - label); shoots you already have keep their Card 01 folders, and nothing on your drives is moved or renamed.
 
 ### Improved
+- New shoots go under a **Wharf** folder in Resolve's Project Manager, and a Wharf collection set and keywords in Lightroom. Shoots you already have stay under Offload, so sending one again still opens its existing project and collection.
+- The Lightroom plug-in is called Wharf in Lightroom (Plug-in Manager, and Library › Plug-in Extras › Add Photos from Wharf Now). Update it from Settings › Lightroom Classic, then reopen Lightroom.
+- The website has a privacy page listing every time Wharf connects to the internet and what it sends.
 - Settings and the FTP page are shorter: the long explanations and the camera how-to fold into dropdowns.
 
 ### Fixed
+- "About this drive" for a folder you added (a recorder export, a drone download) shows the drive it's on, instead of "Asking the system about this media…" for ever.
 - Send to Resolve on Windows works when Wharf has to open Resolve itself. It used to contact Resolve before Resolve was ready, which broke Resolve's scripting until it was restarted, and the message wrongly blamed your Resolve preferences.
 - Send to Resolve no longer gets stuck on "Opening project" when Resolve has an empty, never-saved Untitled Project open. If that project has work in it, Wharf leaves it alone and asks you to save it first.
 - When Resolve is showing a message of its own, such as a software update, Send to Resolve waits up to a minute for you to close it, then says that's what is in the way instead of "Is another project busy?".
