@@ -19,6 +19,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 - Settings and the FTP page are shorter: the long explanations and the camera how-to fold into dropdowns.
 
 ### Fixed
+- Send to Resolve on Windows works when Wharf has to open Resolve itself. It used to contact Resolve before Resolve was ready, which broke Resolve's scripting until it was restarted, and the message wrongly blamed your Resolve preferences.
 - Send to Resolve no longer gets stuck on "Opening project" when Resolve has an empty, never-saved Untitled Project open. If that project has work in it, Wharf leaves it alone and asks you to save it first.
 - When Resolve is showing a message of its own, such as a software update, Send to Resolve waits up to a minute for you to close it, then says that's what is in the way instead of "Is another project busy?".
 
