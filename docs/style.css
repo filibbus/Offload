@@ -121,6 +121,21 @@ section { padding: 96px 0; }
 /* Search split */
 .split-in { display: grid; grid-template-columns: .85fr 1.25fr; gap: 64px; align-items: center; }
 
+/* Project folders */
+.folders .sub { margin-bottom: 18px; }
+.tree-card { padding: 18px 0; border-radius: 24px; border: 1px solid var(--line-strong); background: #131316; box-shadow: 0 40px 120px rgba(0, 0, 0, .45); overflow: hidden; }
+.tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+.tree .row { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 24px; }
+.tree ul .row { padding-left: 52px; }
+.tree ul ul .row { padding-left: 80px; }
+.tree ul ul ul .row { padding-left: 108px; }
+.tree svg { width: 22px; flex: none; fill: var(--faint); }
+.tree b { font-weight: 500; }
+.tree small { margin-left: auto; color: var(--muted); font-size: 13.5px; text-align: right; }
+.tree .shoot > .row { background: var(--accent-soft); }
+.tree .shoot > .row b { font-weight: 650; }
+.tree .shoot > .row svg { fill: var(--accent-2); }
+
 /* Resolve */
 .resolve { text-align: center; }
 .resolve .head .sub { margin-left: auto; margin-right: auto; }
@@ -227,6 +242,10 @@ section { padding: 96px 0; }
   .hero .cta .btn { width: 100%; }
   .hero-shot { margin-top: 44px; }
   .how { padding-top: 72px; }
+  .tree .row { padding: 6px 16px; gap: 10px; }
+  .tree ul .row { padding-left: 30px; }
+  .tree ul ul .row { padding-left: 44px; }
+  .tree ul ul ul .row { padding-left: 58px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .dl, .grid article { transition: none; } }
 
