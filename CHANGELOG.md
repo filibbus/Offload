@@ -24,8 +24,6 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 - **Project file for the free Resolve** (alpha). On the shoot, choose Project file for Resolve, then import it with File › Import › Timeline. Your clips arrive on a timeline in the order you filmed them, recorder audio on a track underneath, and starred clips in a second file. Bins and automatic sync still need Send to Resolve and Studio.
 - **Star the good takes on set** (alpha, Resolve Studio). Star clips and add a short note, even while the card copies. Send to Resolve puts them in a Selects bin with your notes on them.
 - **Main drive missing? Keep editing from the second copy** (alpha, Resolve Studio). On the shoot, choose Use the second copy in Resolve. The clips switch over; timelines and grades stay as they are. Switch back the same way.
-- **Creator and Professional codes** (alpha). A code can now open just Creator, or Creator and Professional. Beta tester and crew codes still open everything, and backing up needs no code. Anything your plan doesn't open says which plan it's in.
-- **See what each plan will include** (alpha). Settings › Plans lists Free, Creator and Professional. The two paid plans are coming soon; codes still unlock everything that works today. On the owner's copy, features still in testing show too, marked Alpha.
 - **FTP from camera: live preview** (alpha). Photos appear on the FTP page as they arrive from the camera; click one to see it large. **End FTP session** stops the server once everything has arrived and been verified, wraps the shoot and offers Send to Lightroom.
 - **Your own Resolve starting setup** (alpha, Pro, Resolve Studio). Pick a preset you saved in Resolve (Settings › DaVinci Resolve) and every new project starts from it: colour management, cache and the rest. Size and frame rate still come from the shoot, and projects you already have don't change.
 - **Large photos open faster in the FTP preview** (alpha). Wharf no longer pauses while a big photo opens, and in a burst the photo you click doesn't wait for the small pictures first.
@@ -34,6 +32,13 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 - **Group clips for grading** (alpha, Pro). Clips shot in the same conditions go into one Resolve colour group, so a power grade on Group Pre-Clip changes all of them. Wharf matches them on picture profile, ISO, white balance, time and the colour of a frame, and never mixes cameras, even two of the same model. Use the button on the shoot: it shows the groups first and changes nothing until you confirm. Or tick it in the Send to Resolve window to group the Dailies timeline. It never touches a grade, clips you've already grouped stay where they are, and running it again only adds new clips. Sony clips only for now; others are listed and left ungrouped.
 
 ## [Unreleased]
+
+### Added
+- **Three plans: Free, Creator and Professional.** Settings › Plans lists what's in each. Backing up is free for good and needs no code. Creator and Professional are coming soon; until then a free code opens them, with nothing to pay.
+- **Codes for one plan.** A code can open just Creator, or Creator and Professional. Beta testers' codes still open everything, so nothing changes for you.
+
+### Improved
+- **You can see which plan a feature is in.** Anything your code doesn't open stays in view, marked Creator or Professional, and your settings for it are kept.
 
 ## [0.4.3-beta.1] - 2026-12-22
 
