@@ -26,6 +26,8 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 
 ## [Unreleased]
 
+## [0.4.3-beta.1] - 2026-12-22
+
 ### Added
 - **Check before you leave**. When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged or cut short, no sound, no recorder audio, or an odd frame rate. It can't judge focus or how the sound is.
 - **Pick clips under each day**. On the card screen, untick a clip or photo to leave it on the card. The day's box ticks or unticks them all. A card with clips left on it still says Don't format.
