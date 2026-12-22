@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plans — Wharf</title>
+  <meta name="description" content="Backing up is free for good, with no account and no code. Creator and Professional are coming later and free to try during the beta." />
+  <meta name="theme-color" content="#0e0e10" />
+  <meta property="og:title" content="Plans — Wharf" />
+  <meta property="og:description" content="Backing up is free for good, with no account and no code. Creator and Professional are coming later and free to try during the beta." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="28" height="28" />Wharf</a>
+      <nav class="links" aria-label="Main">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#features">Features</a>
+        <a href="plans.html" aria-current="page">Plans</a>
+        <a href="help.html">Help</a>
+      </nav>
+      <a class="btn primary small" href="index.html#download">Download</a>
+      <details class="menu">
+        <summary aria-label="Menu"><span></span></summary>
+        <nav aria-label="Menu">
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#features">Features</a>
+          <a href="plans.html" aria-current="page">Plans</a>
+          <a href="help.html">Help</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Plans. Keep in step with src/renderer/plans.js (test/plans.test.js checks it): released features only, no prices until they're decided. -->
+    <section class="works" id="plans">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">Plans</p>
+          <h1>Backing up is free</h1>
+          <p class="sub">On as many Macs and PCs as you like, with no account and no code. Two paid plans are coming later, for saving time after the backup.</p>
+        </header>
+        <div class="plan-list">
+          <article data-plan="free">
+            <header><h3>Free</h3><span class="yes">Free for good</span></header>
+            <p>Get your footage off the card safely.</p>
+            <ul>
+              <li>Checked backups</li>
+              <li>Two drives at once</li>
+              <li>Filing by client and shoot, named your way</li>
+              <li>Export folders</li>
+              <li>Card log and "safe to format"</li>
+              <li>Search every backup</li>
+              <li>Pick clips under each day</li>
+              <li>Check before you leave</li>
+            </ul>
+          </article>
+          <article data-plan="creator">
+            <header><h3>Creator</h3><span class="soon">Coming soon</span></header>
+            <p>For editing your own work. Everything in Free, plus:</p>
+            <ul>
+              <li>Send to Resolve, with music and voiceover</li>
+              <li>Proxies</li>
+              <li>Send to Lightroom Classic</li>
+              <li>Rename on backup</li>
+            </ul>
+          </article>
+          <article data-plan="professional">
+            <header><h3>Professional</h3><span class="soon">Coming soon</span></header>
+            <p>For paid jobs, crews and clients. Everything in Creator, plus:</p>
+            <ul>
+              <li>Audio sync in Resolve</li>
+              <li>Client reports</li>
+              <li>Cloud copy</li>
+            </ul>
+          </article>
+        </div>
+        <p class="works-note">While Wharf is in beta, one free code unlocks everything in Creator and Professional. You can also try Creator or Professional on its own. <a href="#beta">Ask for a code</a>, or <a href="index.html#download">download Wharf</a> and start backing up without one. Nothing is sent anywhere unless you turn on cloud copy or crash reports.</p>
+      </div>
+    </section>
+
+    <!-- Beta sign-up: queued on the licence server; the owner approves each request and emails the code. -->
+    <section class="beta" id="beta">
+      <div class="wrap beta-grid">
+        <div>
+          <p class="eyebrow">Beta</p>
+          <h2>Get a free beta code</h2>
+          <p class="sub">Creator and Professional are free while Wharf is in beta. In return, back up real shoots with it and tell us what breaks or confuses you.</p>
+          <p class="sub">Every request is read by the person who makes Wharf, and codes go out by email, usually within a couple of days. You don't need a code to back up: that's free already.</p>
+        </div>
+        <form class="beta-form" id="beta-form" novalidate>
+          <label>Your name<input name="name" type="text" maxlength="80" autocomplete="name" required /></label>
+          <label>Email<input name="email" type="email" maxlength="200" autocomplete="email" required /></label>
+          <label>What do you shoot? <small>Optional: the kind of work and your cameras</small><textarea name="shoots" maxlength="300" rows="3" placeholder="Weddings and corporate on an FX3 and FX6"></textarea></label>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+          <button class="btn primary big" type="submit">Ask for a code</button>
+          <p class="form-note" id="beta-status" role="status" aria-live="polite"></p>
+          <p class="form-small">We keep your name, email and answer only to send your code and contact you about the beta. <a href="privacy.html#beta">Privacy</a></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- What each editing app can take from Wharf. Only released features: keep it in step with Settings › General in the app. -->
+    <section class="works" id="works-with">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">Works with</p>
+          <h2>What works with your editing app</h2>
+          <p class="sub">Backing up, checking, filing and searching work with any editing app, or none. Sending a shoot straight into your app depends on which one you have.</p>
+        </header>
+        <div class="works-list">
+          <article><h3>DaVinci Resolve Studio</h3><p class="yes">Send to Resolve works</p><p>Bins, reel names, proxies, synced audio, music and voiceover, set up for you. Your colour is left alone. Resolve 21.1 or newer comes with everything Wharf needs.</p></article>
+          <article><h3>DaVinci Resolve (free)</h3><p class="no">No Send to Resolve</p><p>Blackmagic only lets other apps control the Studio version. Drag the shoot's folders into the Media page instead.</p></article>
+          <article><h3>Lightroom Classic</h3><p class="yes">Send to Lightroom works</p><p>Photos are added where Wharf saved them, with a collection for each shoot.</p></article>
+          <article><h3>Lightroom (not Classic)</h3><p class="no">No Send to Lightroom</p><p>It doesn't take plug-ins like ours. Add the shoot's Photos folder yourself.</p></article>
+          <article><h3>Premiere Pro, Final Cut Pro and others</h3><p class="no">No send button</p><p>Import the shoot's folders as usual. They're sorted by camera and card.</p></article>
+        </div>
+        <p class="works-note">Send to Resolve and Send to Lightroom are in the Creator plan, free with a code during the beta. Check your version before you ask for a code.</p>
+      </div>
+    </section>
+
+    <!-- The owner's promise (docs/licensing-and-payments.md, "No pressure, easy to leave"). Paid plans don't exist yet, so it speaks of when they do. -->
+    <section class="promise" id="promise">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">Our promise</p>
+          <h2>Your footage comes first</h2>
+          <p class="sub">Wharf exists to get your work off the card safely. That part is free, and we'll never take it away or put it behind a payment.</p>
+        </header>
+        <div class="promise-list">
+          <div><h3>Safe backups, free for good</h3><p>Checked copies to two drives, filed by client and shoot, for as long as you use Wharf.</p></div>
+          <div><h3>No pressure to pay</h3><p>Paid plans will be for saving time after the backup. No countdowns, and no pop-ups while your card is copying.</p></div>
+          <div><h3>Easy to leave</h3><p>If you ever pay, cancelling will take a couple of clicks. Your backups, folders and projects stay yours, and backing up keeps working.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand small"><img src="images/icon.png" alt="" width="20" height="20" />Wharf</span>
+      <span class="muted">Verified card backup for Mac and Windows.</span>
+      <span class="grow"></span>
+      <a href="plans.html">Plans</a>
+      <a href="help.html">Help</a>
+      <a href="help.html#updates">What's new</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/filibbus/Offload" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

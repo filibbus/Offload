@@ -12,20 +12,34 @@
   <meta property="og:type" content="website" />
   <link rel="icon" href="favicon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>
+    // These sections used to be on this page. Links to them already out there still land in the right place.
+    (() => {
+      const to = { '#plans': 'plans.html', '#beta': 'plans.html#beta', '#promise': 'plans.html#promise', '#works-with': 'plans.html#works-with', '#faq': 'help.html', '#updates': 'help.html#updates' }[location.hash];
+      if (to) location.replace(to);
+    })();
+  </script>
 </head>
 <body>
   <header class="nav">
     <div class="wrap nav-in">
       <a class="brand" href="#top"><img src="images/icon.png" alt="" width="28" height="28" />Wharf</a>
-      <nav class="links">
+      <nav class="links" aria-label="Main">
         <a href="#how-it-works">How it works</a>
         <a href="#features">Features</a>
-        <a href="#resolve">Resolve</a>
-        <a href="#faq">FAQ</a>
-        <a href="#plans">Plans</a>
-        <a href="#beta">Free beta code</a>
+        <a href="plans.html">Plans</a>
+        <a href="help.html">Help</a>
       </nav>
       <a class="btn primary small" href="#download">Download</a>
+      <details class="menu">
+        <summary aria-label="Menu"><span></span></summary>
+        <nav aria-label="Menu">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="plans.html">Plans</a>
+          <a href="help.html">Help</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -36,7 +50,11 @@
         <p class="pill"><span class="dot"></span><span id="hero-version">For Mac and Windows</span></p>
         <h1>Is that card<br /><span class="grad">really backed up?</span></h1>
         <p class="lede">Wharf copies every new file off your camera card, reads each copy back to prove it matches, and files it in project folders it builds for you. When it says it's safe to eject, it is.</p>
-        <div class="cta center" id="hero-cta">
+        <div class="cta center" data-phone hidden>
+          <a class="btn primary big" href="#download" data-email>Email me the link</a>
+          <button class="btn ghost big" type="button" data-copy>Copy the link</button>
+        </div>
+        <div class="cta center" id="hero-cta" data-computer>
           <a class="btn primary big" href="https://github.com/filibbus/Offload/releases" data-dl="auto">Download Wharf</a>
           <a class="btn ghost big" href="#how-it-works">How it works</a>
         </div>
@@ -53,22 +71,6 @@
           <li><b>140+ cameras</b><span>RED, ARRI, Sony, Canon, Blackmagic…</span></li>
           <li><b>0 writes</b><span>to your card, ever</span></li>
         </ul>
-      </div>
-    </section>
-
-    <!-- The owner's promise (docs/licensing-and-payments.md, "No pressure, easy to leave"). Paid plans don't exist yet, so it speaks of when they do. -->
-    <section class="promise" id="promise">
-      <div class="wrap">
-        <header class="head">
-          <p class="eyebrow">Our promise</p>
-          <h2>Your footage comes first</h2>
-          <p class="sub">Wharf exists to get your work off the card safely. That part is free, and we'll never take it away or put it behind a payment.</p>
-        </header>
-        <div class="promise-list">
-          <div><h3>Safe backups, free for good</h3><p>Checked copies to two drives, filed by client and shoot, for as long as you use Wharf.</p></div>
-          <div><h3>No pressure to pay</h3><p>Paid plans will be for saving time after the backup. No countdowns, and no pop-ups while your card is copying.</p></div>
-          <div><h3>Easy to leave</h3><p>If you ever pay, cancelling will take a couple of clicks. Your backups, folders and projects stay yours, and backing up keeps working.</p></div>
-        </div>
       </div>
     </section>
 
@@ -110,7 +112,7 @@
             <h3>Wait for the green tick</h3>
             <p>The card is read once and written to every drive. Each copy is read back from the drive itself, not the computer's memory, and its checksum compared with the card's. Only then does Wharf say it's safe to eject, and a backup report is saved with the shoot.</p>
           </div>
-          <figure class="shot"><img src="images/done.jpg" width="1800" height="1125" loading="lazy" alt="Backed up and verified on both drives: 22 files into Northwind Coffee, Winter menu launch, then the question 'Is this shoot finished?' with Yes, it's wrapped, Still shooting and I need the card now" /></figure>
+          <figure class="shot"><img src="images/done.jpg" width="1800" height="1125" loading="lazy" alt="Backed up and verified: 22 files into Northwind Coffee, Harbour promo, with a green message that it's safe to eject and a reminder to keep the card until there's a copy on a second drive" /></figure>
         </div>
 
         <div class="step flip">
@@ -120,18 +122,9 @@
             <p>The card log keeps every card you've backed up, by shoot. Green means it's verified on two drives and the shoot is wrapped, so it's safe to format in the camera. Orange means keep it for now. Red means don't format: it has files that aren't backed up.</p>
             <p class="muted small">Need a card back mid-shoot? Clear it early with "I need it now". Wharf never formats or erases a card itself.</p>
           </div>
-          <figure class="shot"><img src="images/cardlog.jpg" width="1800" height="1125" loading="lazy" alt="The card log: two cards safe to format in camera, two to keep for now and one not to format, grouped by shoot" /></figure>
+          <figure class="shot"><img src="images/cardlog.jpg" width="1800" height="1125" loading="lazy" alt="The card log: three cards from a wrapped shoot are safe to format in camera, two are to keep for now, and one that's plugged in isn't backed up, so don't format it" /></figure>
         </div>
 
-        <div class="step">
-          <div class="copy">
-            <span class="n">5</span>
-            <h3>Start editing</h3>
-            <p>Send the footage to DaVinci Resolve and the project is built for you: bins per camera and card, proxies linked, recorder audio synced. Send the photos to Lightroom Classic. Or find any clip later by searching what you remember about it.</p>
-            <a class="link" href="#resolve">What Resolve gets →</a>
-          </div>
-          <figure class="shot"><img src="images/shoots.jpg" width="1800" height="1125" loading="lazy" alt="The Shoots list grouped by client, with a thumbnail strip, Reports, Make proxies and Send to Resolve per shoot" /></figure>
-        </div>
       </div>
     </section>
 
@@ -171,29 +164,28 @@
           <article><div class="ic">!</div><h3>Check before you leave</h3><p>When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged, cut short, no sound or an odd frame rate.</p></article>
           <article><div class="ic">⧉</div><h3>Second drive, same pass</h3><p>Mirror to another drive while you copy. The card is still read only once.</p></article>
           <article><div class="ic">⇄</div><h3>Only what's new</h3><p>Files are known by their content, not their name. Plug a card in again and only new clips copy.</p></article>
-          <article><div class="ic">☑</div><h3>Pick clips if you want to</h3><p>Everything is ticked to start with. Leave a clip out and Wharf keeps telling you not to format that card.</p></article>
-          <article><div class="ic">⌕</div><h3>Search every backup</h3><p>“northwind s-log3”, “vertical 4k”, “raw”. Finds files with thumbnails, even with the drives unplugged.</p></article>
           <article><div class="ic">▤</div><h3>Reports for clients</h3><p>A PDF summary and a CSV with every file's checksum, saved in the shoot's Reports folder.</p></article>
           <article><div class="ic">▶</div><h3>Proxies in the background</h3><p>1080p ProRes Proxy or H.264, made from the backup so the card can go back in the camera.</p></article>
+          <article><div class="ic">▣</div><h3>Photos to Lightroom</h3><p>Photo cards go straight into Lightroom Classic: added in place, a collection per shoot, raw and JPEG stacked.</p></article>
+          <article><div class="ic">☾</div><h3>Survives the unexpected</h3><p>Drive full, card pulled, power cut: Wharf stops cleanly and finishes into the same folder next time.</p></article>
+        </div>
+        <details class="more-features">
+          <summary>8 more features</summary>
+          <div class="grid">
+          <article><div class="ic">☑</div><h3>Pick clips if you want to</h3><p>Everything is ticked to start with. Leave a clip out and Wharf keeps telling you not to format that card.</p></article>
+          <article><div class="ic">⌕</div><h3>Search every backup</h3><p>“northwind s-log3”, “vertical 4k”, “raw”. Finds files with thumbnails, even with the drives unplugged.</p></article>
           <article><div class="ic">☁</div><h3>Cloud copy</h3><p>A third copy to Backblaze B2, Wasabi, Cloudflare R2, S3 or any S3-compatible storage.</p></article>
           <article><div class="ic">Aa</div><h3>Rename if you like</h3><p>Optional names like <code>{date}_{shoot}_{clip}</code>. Sony XML and other sidecars follow their clip.</p></article>
           <article><div class="ic">◎</div><h3>Cinema RAW cards</h3><p>RED R3D, ARRIRAW, Blackmagic RAW, Canon Cinema RAW Light and Nikon N-RAW are backed up and named by camera.</p></article>
-          <article><div class="ic">☾</div><h3>Survives the unexpected</h3><p>Drive full, card pulled, power cut: Wharf stops cleanly and finishes into the same folder next time.</p></article>
           <article><div class="ic">🔒</div><h3>Read-only on cards</h3><p>Never writes to, renames or deletes anything on a card. Your library stays on your computer.</p></article>
           <article><div class="ic">▭</div><h3>Folders named your way</h3><p>Date first or name first, set separately for video and photo shoots.</p></article>
           <article><div class="ic">▷</div><h3>A place for finished work</h3><p>Exports has its own Videos and Photos folders, so the final files stay with the shoot they came from.</p></article>
-          <article><div class="ic">▣</div><h3>Photos to Lightroom</h3><p>Photo cards go straight into Lightroom Classic: added in place, a collection per shoot, raw and JPEG stacked.</p></article>
-        </div>
+          </div>
+        </details>
       </div>
     </section>
 
     <!-- Search -->
-    <section class="grid-sec">
-      <div class="wrap">
-        <figure class="shot"><img src="images/grid.jpg" width="1800" height="1125" loading="lazy" alt="The card screen in Grid view: a frame from every clip with its length and a LOG badge, photos below, and the slate across the top with card number, camera, new clips, runtime and size" /></figure>
-      </div>
-    </section>
-
     <section class="search-sec">
       <div class="wrap split-in">
         <div class="copy">
@@ -222,127 +214,30 @@
           <li>Deliver set to the shoot's Exports › Videos folder</li>
         </ul>
         <figure class="shot resolve-shot"><img src="images/resolve.jpg" width="1800" height="1125" loading="lazy" alt="The Send to DaVinci Resolve window for Winter menu launch: project name, 3840 × 2160 at 23.976 fps from the footage, horizontal or vertical, Add recorded audio, and an optional Dailies timeline" /></figure>
+        <p class="works-note">Needs DaVinci Resolve Studio. <a href="plans.html#works-with">What works with your editing app</a></p>
         <ul class="chips">
           <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series, H6 &amp; H5studio</li><li>Tascam DR-10L &amp; Portacapture X8</li><li>Sound Devices MixPre, 833 &amp; 888</li><li>Deity PR-2</li><li>any Broadcast WAV recorder</li>
         </ul>
       </div>
     </section>
 
-    <!-- What each editing app can take from Wharf. Only released features: keep it in step with Settings › General in the app. -->
-    <section class="works" id="works-with">
-      <div class="wrap">
-        <header class="head">
-          <p class="eyebrow">Works with</p>
-          <h2>What works with your editing app</h2>
-          <p class="sub">Backing up, checking, filing and searching work with any editing app, or none. Sending a shoot straight into your app depends on which one you have.</p>
-        </header>
-        <div class="works-list">
-          <article><h3>DaVinci Resolve Studio</h3><p class="yes">Send to Resolve works</p><p>Bins, reel names, proxies, synced audio, music and voiceover, set up for you. Your colour is left alone. Resolve 21.1 or newer comes with everything Wharf needs.</p></article>
-          <article><h3>DaVinci Resolve (free)</h3><p class="no">No Send to Resolve</p><p>Blackmagic only lets other apps control the Studio version. Drag the shoot's folders into the Media page instead.</p></article>
-          <article><h3>Lightroom Classic</h3><p class="yes">Send to Lightroom works</p><p>Photos are added where Wharf saved them, with a collection for each shoot.</p></article>
-          <article><h3>Lightroom (not Classic)</h3><p class="no">No Send to Lightroom</p><p>It doesn't take plug-ins like ours. Add the shoot's Photos folder yourself.</p></article>
-          <article><h3>Premiere Pro, Final Cut Pro and others</h3><p class="no">No send button</p><p>Import the shoot's folders as usual. They're sorted by camera and card.</p></article>
-        </div>
-        <p class="works-note">Send to Resolve and Send to Lightroom are in the <a href="#plans">Creator plan</a>, free with a code during the beta. Check your version before you ask for a code.</p>
-      </div>
-    </section>
-
-    <!-- Plans. Keep in step with src/renderer/plans.js (test/plans.test.js checks it): released features only, no prices until they're decided. -->
-    <section class="works" id="plans">
+    <!-- Plans in brief. The lists are on plans.html. -->
+    <section class="works brief" id="plans-brief">
       <div class="wrap">
         <header class="head">
           <p class="eyebrow">Plans</p>
           <h2>Backing up is free</h2>
-          <p class="sub">On as many Macs and PCs as you like, with no account and no code. Two paid plans are coming later, for saving time after the backup.</p>
+          <p class="sub">No account, no code, on as many computers as you like. Two paid plans are coming later, and both are free to try during the beta.</p>
         </header>
         <div class="plan-list">
-          <article data-plan="free">
-            <header><h3>Free</h3><span class="yes">Free for good</span></header>
-            <p>Get your footage off the card safely.</p>
-            <ul>
-              <li>Checked backups</li>
-              <li>Two drives at once</li>
-              <li>Filing by client and shoot, named your way</li>
-              <li>Export folders</li>
-              <li>Card log and "safe to format"</li>
-              <li>Search every backup</li>
-              <li>Pick clips under each day</li>
-              <li>Check before you leave</li>
-            </ul>
-          </article>
-          <article data-plan="creator">
-            <header><h3>Creator</h3><span class="soon">Coming soon</span></header>
-            <p>For editing your own work. Everything in Free, plus:</p>
-            <ul>
-              <li>Send to Resolve, with music and voiceover</li>
-              <li>Proxies</li>
-              <li>Send to Lightroom Classic</li>
-              <li>Rename on backup</li>
-            </ul>
-          </article>
-          <article data-plan="professional">
-            <header><h3>Professional</h3><span class="soon">Coming soon</span></header>
-            <p>For paid jobs, crews and clients. Everything in Creator, plus:</p>
-            <ul>
-              <li>Audio sync in Resolve</li>
-              <li>Client reports</li>
-              <li>Cloud copy</li>
-            </ul>
-          </article>
+          <article><header><h3>Free</h3><span class="yes">Free for good</span></header><p>Get your footage off the card safely.</p></article>
+          <article><header><h3>Creator</h3><span class="soon">Coming soon</span></header><p>For editing your own work: Resolve, Lightroom and proxies.</p></article>
+          <article><header><h3>Professional</h3><span class="soon">Coming soon</span></header><p>For paid jobs: audio sync, client reports and cloud copy.</p></article>
         </div>
-        <p class="works-note">While Wharf is in beta, one free code unlocks everything in Creator and Professional. You can also try Creator or Professional on its own. <a href="#beta">Ask for a code</a>, or <a href="#download">download Wharf</a> and start backing up without one. Nothing is sent anywhere unless you turn on cloud copy or crash reports.</p>
-      </div>
-    </section>
-
-    <!-- Beta sign-up: queued on the licence server; the owner approves each request and emails the code. -->
-    <section class="beta" id="beta">
-      <div class="wrap beta-grid">
-        <div>
-          <p class="eyebrow">Beta</p>
-          <h2>Get a free beta code</h2>
-          <p class="sub">Creator and Professional are free while Wharf is in beta. In return, back up real shoots with it and tell us what breaks or confuses you.</p>
-          <p class="sub">Every request is read by the person who makes Wharf, and codes go out by email, usually within a couple of days. You don't need a code to back up: that's free already.</p>
+        <div class="cta">
+          <a class="btn ghost" href="plans.html">Compare plans</a>
+          <a class="btn ghost" href="plans.html#beta">Get a free beta code</a>
         </div>
-        <form class="beta-form" id="beta-form" novalidate>
-          <label>Your name<input name="name" type="text" maxlength="80" autocomplete="name" required /></label>
-          <label>Email<input name="email" type="email" maxlength="200" autocomplete="email" required /></label>
-          <label>What do you shoot? <small>Optional: the kind of work and your cameras</small><textarea name="shoots" maxlength="300" rows="3" placeholder="Weddings and corporate on an FX3 and FX6"></textarea></label>
-          <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
-          <button class="btn primary big" type="submit">Ask for a code</button>
-          <p class="form-note" id="beta-status" role="status" aria-live="polite"></p>
-          <p class="form-small">We keep your name, email and answer only to send your code and contact you about the beta. <a href="privacy.html#beta">Privacy</a></p>
-        </form>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="faq" id="faq">
-      <div class="wrap narrow">
-        <header class="head">
-          <p class="eyebrow">FAQ</p>
-          <h2>Questions</h2>
-        </header>
-        <details><summary>Do I need a code to use Wharf?</summary><p>No. Download it and back up cards straight away: verified copies, a second drive, filing, the card log and "safe to format" are free and always will be. A code unlocks everything in Creator and Professional (Resolve, Lightroom, proxies, reports, cloud copy and rename). If a code runs out, only those pause; your backups never stop.</p></details>
-        <details><summary>Does Wharf change anything on my card?</summary><p>No. It only reads. It never writes, renames or deletes anything on a card, and its thumbnails and file details are kept on your computer. Formatting the card stays your job, in the camera.</p></details>
-        <details><summary>How do I know the copy is good?</summary><p>After copying, Wharf reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
-        <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Wharf stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
-        <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. Over 140 cameras and recorders are recognised, from RED, ARRI, Sony (including VENICE and the FX line), Canon's C-series and EOS R, Blackmagic, Panasonic, Nikon, Fujifilm, DJI, GoPro, Insta360 and Atomos. Most are named from their own files; for a few, like RED, Wharf knows the brand from the R3D files and you pick the model once. The camera's own thumbnail files are left out of your backup.</p></details>
-        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio (not the free version), Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Wharf plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
-        <details><summary>How do I sync audio from a separate recorder?</summary><p>Back up the recorder's card (or a folder of its files) into the same shoot, like a camera card. When you send the shoot to Resolve, choose timecode, waveform, or timecode then waveform, and the audio is attached to each clip in its bin. Timecode needs a recorder that writes it, like RØDE Wireless PRO, Deity or Zoom F-series; waveform works with any recorder as long as the camera recorded scratch audio.</p></details>
-        <details><summary>Does Wharf send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Wharf sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
-        <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
-      </div>
-    </section>
-
-    <!-- What's new -->
-    <section class="updates" id="updates">
-      <div class="wrap narrow">
-        <header class="head">
-          <p class="eyebrow">What's new</p>
-          <h2>Patch notes</h2>
-          <p class="sub">Wharf updates itself and shows these in the app. Straight from <a href="https://github.com/filibbus/Offload/releases" rel="noopener">GitHub Releases</a>.</p>
-        </header>
-        <div id="notes" class="notes"><p class="muted">Loading patch notes…</p></div>
       </div>
     </section>
 
@@ -353,7 +248,13 @@
           <h2>Back up your next card with Wharf</h2>
           <p class="sub" id="dl-sub">Pick the file for your computer.</p>
         </header>
-        <div class="dl-grid" id="dl-grid">
+        <!-- Shown on phones and tablets instead of the files, which only run on a computer (site.js). -->
+        <div class="cta center send" data-phone hidden>
+          <a class="btn primary big" href="#download" data-email>Email me the link</a>
+          <button class="btn ghost big" type="button" data-copy>Copy the link</button>
+        </div>
+        <p class="muted send-note" data-phone hidden>Or type <b>wharf.video</b> into your computer's browser.</p>
+        <div class="dl-grid" id="dl-grid" data-computer>
           <a class="dl" data-asset="mac-arm64" href="https://github.com/filibbus/Offload/releases">
             <span class="os"></span><b>Mac</b><small>Apple silicon (M1 and later)</small><span class="file">.dmg</span>
           </a>
@@ -364,7 +265,7 @@
             <span class="os win"></span><b>Windows</b><small>Windows 10 and 11</small><span class="file">.exe</span>
           </a>
         </div>
-        <details class="first-run">
+        <details class="first-run" data-computer>
           <summary>Opening it the first time</summary>
           <p>Wharf isn't signed with an Apple or Microsoft certificate yet, so your computer asks once:</p>
           <ul>
@@ -387,10 +288,11 @@
       <span class="brand small"><img src="images/icon.png" alt="" width="20" height="20" />Wharf</span>
       <span class="muted">Verified card backup for Mac and Windows.</span>
       <span class="grow"></span>
-      <a href="https://github.com/filibbus/Offload" rel="noopener">GitHub</a>
-      <a href="https://github.com/filibbus/Offload/releases" rel="noopener">Releases</a>
-      <a href="https://github.com/filibbus/Offload/blob/HEAD/CHANGELOG.md" rel="noopener">Changelog</a>
+      <a href="plans.html">Plans</a>
+      <a href="help.html">Help</a>
+      <a href="help.html#updates">What's new</a>
       <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/filibbus/Offload" rel="noopener">GitHub</a>
     </div>
   </footer>
 

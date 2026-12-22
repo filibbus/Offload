@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help — Wharf</title>
+  <meta name="description" content="Answers about backing up cards with Wharf, when a card is safe to format, codes, DaVinci Resolve and Lightroom." />
+  <meta name="theme-color" content="#0e0e10" />
+  <meta property="og:title" content="Help — Wharf" />
+  <meta property="og:description" content="Answers about backing up cards with Wharf, when a card is safe to format, codes, DaVinci Resolve and Lightroom." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="28" height="28" />Wharf</a>
+      <nav class="links" aria-label="Main">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#features">Features</a>
+        <a href="plans.html">Plans</a>
+        <a href="help.html" aria-current="page">Help</a>
+      </nav>
+      <a class="btn primary small" href="index.html#download">Download</a>
+      <details class="menu">
+        <summary aria-label="Menu"><span></span></summary>
+        <nav aria-label="Menu">
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#features">Features</a>
+          <a href="plans.html">Plans</a>
+          <a href="help.html" aria-current="page">Help</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="help-top">
+      <div class="wrap narrow">
+        <p class="eyebrow">Help</p>
+        <h1>How can we help?</h1>
+        <p class="sub">Short answers to common questions. Can't find yours? Email <a href="mailto:support@wharf.video">support@wharf.video</a>.</p>
+        <nav class="topics" aria-label="Help topics">
+          <a href="#start">Getting started</a>
+          <a href="#safe">Is my footage safe?</a>
+          <a href="#codes">Plans and codes</a>
+          <a href="#editing">Resolve and Lightroom</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#updates">What's new</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="faq help" id="faq">
+      <div class="wrap narrow">
+        <h2 id="start">Getting started</h2>
+        <details><summary>How do I back up a card?</summary><p>Plug it in. Wharf opens with the card's new files. Pick a new or existing shoot and click Back up, then wait for the green tick.</p></details>
+        <details><summary>My computer won't open Wharf the first time</summary>
+          <p>Wharf isn't signed with an Apple or Microsoft certificate yet, so your computer asks once:</p>
+          <ul>
+            <li><b>Mac:</b> open the DMG and drag Wharf into Applications. If macOS says it can't check the app, go to <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li>
+            <li><b>Windows:</b> if SmartScreen says "Windows protected your PC", click <b>More info › Run anyway</b>.</li>
+          </ul>
+        </details>
+        <details><summary>Can I back up a folder instead of a card?</summary><p>Yes. Choose "Back up a folder…" in the sidebar. It's handy for recorder files, drone downloads or footage someone sent you.</p></details>
+        <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. Over 140 cameras and recorders are recognised, from RED, ARRI, Sony (including VENICE and the FX line), Canon's C-series and EOS R, Blackmagic, Panasonic, Nikon, Fujifilm, DJI, GoPro, Insta360 and Atomos. Most are named from their own files; for a few, like RED, Wharf knows the brand from the R3D files and you pick the model once. The camera's own thumbnail files are left out of your backup.</p></details>
+
+        <h2 id="safe">Is my footage safe?</h2>
+        <details><summary>How do I know the copy is good?</summary><p>After copying, Wharf reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
+        <details><summary>When is a card safe to format?</summary><p>When the card log shows it in green: every file is verified on two drives and you've told Wharf the shoot is wrapped. Orange means keep it for now. Red means it has files that aren't backed up. Format it in the camera, not on the computer.</p></details>
+        <details><summary>Does Wharf change anything on my card?</summary><p>No. It only reads. It never writes, renames or deletes anything on a card, and its thumbnails and file details are kept on your computer. Formatting the card stays your job, in the camera.</p></details>
+        <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Wharf stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
+
+        <h2 id="codes">Plans and codes</h2>
+        <details><summary>Do I need a code to use Wharf?</summary><p>No. Download it and back up cards straight away: verified copies, a second drive, filing, the card log and "safe to format" are free and always will be. A code unlocks everything in Creator and Professional (Resolve, Lightroom, proxies, reports, cloud copy and rename). If a code runs out, only those pause; your backups never stop.</p></details>
+        <details><summary>Where do I enter my code?</summary><p>In Wharf, open Settings › Updates and feedback and paste it in. Don't have one? <a href="plans.html#beta">Ask for a free beta code</a>.</p></details>
+
+        <h2 id="editing">Resolve and Lightroom</h2>
+        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio (not the free version), Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Wharf plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
+        <details><summary>How do I sync audio from a separate recorder?</summary><p>Back up the recorder's card (or a folder of its files) into the same shoot, like a camera card. When you send the shoot to Resolve, choose timecode, waveform, or timecode then waveform, and the audio is attached to each clip in its bin. Timecode needs a recorder that writes it, like RØDE Wireless PRO, Deity or Zoom F-series; waveform works with any recorder as long as the camera recorded scratch audio.</p></details>
+
+        <h2 id="privacy">Privacy</h2>
+        <details><summary>Does Wharf send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Wharf sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
+        <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
+
+        <div class="fb">
+          <span>Found a bug or have an idea?</span>
+          <a class="btn ghost small" href="https://github.com/filibbus/Offload/issues/new?template=bug_report.yml" rel="noopener">Report a bug</a>
+          <a class="btn ghost small" href="https://github.com/filibbus/Offload/issues/new?template=feature_request.yml" rel="noopener">Suggest an idea</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's new -->
+    <section class="updates" id="updates">
+      <div class="wrap narrow">
+        <header class="head">
+          <p class="eyebrow">What's new</p>
+          <h2>Patch notes</h2>
+          <p class="sub">Wharf updates itself and shows these in the app. Straight from <a href="https://github.com/filibbus/Offload/releases" rel="noopener">GitHub Releases</a>.</p>
+        </header>
+        <div id="notes" class="notes"><p class="muted">Loading patch notes…</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand small"><img src="images/icon.png" alt="" width="20" height="20" />Wharf</span>
+      <span class="muted">Verified card backup for Mac and Windows.</span>
+      <span class="grow"></span>
+      <a href="plans.html">Plans</a>
+      <a href="help.html">Help</a>
+      <a href="help.html#updates">What's new</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/filibbus/Offload" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

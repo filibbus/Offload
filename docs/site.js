@@ -31,6 +31,8 @@
     return out.join('');
   }
 
+  const onPhone = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1); // iPad says "Mac" too
+
   const mb = (bytes) => `${Math.round(bytes / 1048576)} MB`;
   const date = (iso) => new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
   // v0.2.0-beta.1 → "0.2.0 beta 1"
@@ -39,11 +41,11 @@
   const notesOnly = (body) => String(body || '').split(/\n-{3,}\s*\n/)[0];
 
   function detectOS() {
+    if (onPhone) return null;
     const ua = navigator.userAgent;
     const plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
     if (/Win/i.test(plat) || /Windows/i.test(ua)) return 'win';
     if (/Mac/i.test(plat) || /Mac OS X/i.test(ua)) {
-      if (/iPhone|iPad/.test(ua) || navigator.maxTouchPoints > 1) return null; // iPad says "Mac" too
       return 'mac-arm64'; // Browsers don't reveal Apple silicon vs Intel reliably; most Macs sold since 2020 are Apple silicon.
     }
     return null;
@@ -58,8 +60,10 @@
   function fillDownloads(release) {
     const v = version(release);
     const beta = release.prerelease;
+    if (!$('#dl-grid')) return;
     $('#hero-version').textContent = `Version ${v}`;
-    $('#dl-sub').innerHTML = `Version <b>${esc(v)}</b>, released ${esc(date(release.published_at))}. ` +
+    if (onPhone) $('#dl-sub').textContent = `Version ${v}, for Mac and Windows. Email yourself the link, or copy it, and open it there.`;
+    else $('#dl-sub').innerHTML = `Version <b>${esc(v)}</b>, released ${esc(date(release.published_at))}. ` +
       `<a href="${esc(release.html_url)}" rel="noopener">All files and checksums</a>`;
 
     for (const el of $$('.dl[data-asset]')) {
@@ -89,20 +93,22 @@
 
   function fillNotes(releases) {
     const box = $('#notes');
+    if (!box) return;
     const shown = releases.slice(0, 3);
-    box.innerHTML = shown.map((r) => `
-      <article class="note">
-        <div class="note-head">
+    box.innerHTML = shown.map((r, i) => `
+      <details class="note"${i ? '' : ' open'}>
+        <summary class="note-head">
           <b>${esc(version(r))}</b>
           <span class="tag${r.prerelease ? '' : ' stable'}">${r.prerelease ? 'Beta' : 'Stable'}</span>
           <time datetime="${esc(r.published_at)}">${esc(date(r.published_at))}</time>
-        </div>
+        </summary>
         ${md(notesOnly(r.body)) || '<p class="muted">No notes for this release.</p>'}
-      </article>`).join('') +
+      </details>`).join('') +
       `<p class="more"><a class="btn ghost small" href="${RELEASES}" rel="noopener">All releases on GitHub</a></p>`;
   }
 
   function offline() {
+    if (!$('#notes')) return;
     $('#notes').innerHTML = `<p class="muted">Couldn't reach GitHub just now. <a href="${RELEASES}" rel="noopener">See the patch notes on GitHub</a>.</p>`;
   }
 
@@ -111,16 +117,42 @@
   const getJSON = (url) => fetch(url, { headers: { Accept: 'application/vnd.github+json' } })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${url} said ${r.status}`))));
 
-  getJSON(`https://api.github.com/repos/${REPO}/releases?per_page=10`)
+  // Only the pages that show downloads or patch notes ask GitHub for them.
+  if ($('#dl-grid') || $('#notes')) getJSON(`https://api.github.com/repos/${REPO}/releases?per_page=10`)
     .catch(() => getJSON('releases.json'))
     .then((list) => {
       const releases = list.filter((r) => !r.draft);
-      if (!releases.length) { $('#notes').innerHTML = '<p class="muted">No releases yet.</p>'; return; }
+      if (!releases.length) { if ($('#notes')) $('#notes').innerHTML = '<p class="muted">No releases yet.</p>'; return; }
       // Newest stable if there is one, otherwise the newest beta.
       fillDownloads(releases.find((r) => !r.prerelease) || releases[0]);
       fillNotes(releases);
     })
     .catch(offline);
+
+  // Phones and tablets can't run Wharf, so they get the link to take to a computer: a ready-written email
+  // from their own mail app (nothing is collected here), or a copy to paste anywhere.
+  if (onPhone) {
+    const LINK = 'https://wharf.video/#download';
+    const EMAIL = `mailto:?subject=${encodeURIComponent('Wharf for my computer')}&body=${encodeURIComponent(`Open this on your Mac or PC to download Wharf:\r\n${LINK}`)}`;
+    $('.nav .btn').textContent = 'Get Wharf';
+    for (const el of $$('[data-phone]')) el.hidden = false;
+    for (const el of $$('[data-computer]')) el.hidden = true;
+    for (const a of $$('[data-email]')) a.href = EMAIL;
+    for (const button of $$('[data-copy]')) button.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(LINK); button.textContent = 'Link copied'; }
+      catch { button.textContent = 'Type wharf.video instead'; }
+      setTimeout(() => { button.textContent = 'Copy the link'; }, 4000);
+    });
+    if ($('#hero-fine')) $('#hero-fine').textContent = 'Wharf runs on Mac and Windows. Free to back up, no code needed.';
+  }
+
+  // The phone menu: close it after a choice, a tap outside, or Escape.
+  const menu = $('.menu');
+  if (menu) {
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) menu.open = false; });
+    document.addEventListener('click', (e) => { if (!menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus(); } });
+  }
 
   // "Get a free beta code": sends the request to the licence server, where it waits for the owner.
   // text/plain keeps it a simple request (no preflight); the server reads JSON either way.
