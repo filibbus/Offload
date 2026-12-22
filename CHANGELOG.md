@@ -33,6 +33,8 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 
 ## [Unreleased]
 
+## [0.4.4-beta.1] - 2026-12-22
+
 ### Added
 - **Three plans: Free, Creator and Professional.** Settings › Plans lists what's in each. Backing up is free for good and needs no code. Creator and Professional are coming soon; until then a free code opens them, with nothing to pay.
 - **Codes for one plan.** A code can open just Creator, or Creator and Professional. Beta testers' codes still open everything, so nothing changes for you.
