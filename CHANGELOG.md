@@ -22,6 +22,7 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 ## [Unreleased]
 
 ### Improved
+- **A stricter check after copying.** Wharf now reads each copy back from the drive itself. Before, the computer could answer from its own memory, so a drive that stored a file wrongly could have passed. This covers card backups, second copies and FTP. If a drive won't allow it, Wharf tells you.
 - **Choose how shoot folders are named.** Settings › Backups: date first (2026-12-04 Wedding) or name first (Wedding 2026-12-04), set separately for video and photo shoots. Resolve projects and Lightroom collections follow. Shoots you already have keep their names. Lightroom users: update the plug-in after this.
 - **What works with your editing app** is listed in Settings › General and on the website.
 - **Send to Resolve brings your music and voiceover.** Audio in the shoot's Assets › Music and Assets › Voiceover folders goes into matching bins. It's never synced to camera clips or put on a timeline.
