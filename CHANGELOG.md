@@ -11,6 +11,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 <!-- In the owner's and crew alpha builds only. Move a line into Unreleased once the owner has tested
 it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
 
+- **See what each plan will include** (alpha). Settings › Plans lists Free, Creator and Professional. The two paid plans are coming soon; codes still unlock everything that works today.
 - **FTP from camera: live preview** (alpha). Photos appear on the FTP page as they arrive from the camera; click one to see it large. **End FTP session** stops the server once everything has arrived and been verified, wraps the shoot and offers Send to Lightroom.
 - **Your own Resolve starting setup** (alpha, Pro, Resolve Studio). Pick a preset you saved in Resolve (Settings › DaVinci Resolve) and every new project starts from it: colour management, cache and the rest. Size and frame rate still come from the shoot, and projects you already have don't change. If the project manages colour itself, Wharf leaves its LUT off so log footage isn't converted twice.
 - **Large photos open faster in the FTP preview** (alpha). Wharf no longer pauses while a big photo opens, and in a burst the photo you click doesn't wait for the small pictures first.
