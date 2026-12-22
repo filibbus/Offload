@@ -271,3 +271,9 @@ section { padding: 96px 0; }
 .works-list .no { color: var(--text); font-weight: 600; }
 .works-note { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
 @media (max-width: 760px) { .works-list article { grid-template-columns: 1fr; } }
+
+/* Our promise */
+.promise-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
+.promise-list h3 { margin: 0 0 8px; font-size: 18px; }
+.promise-list p { margin: 0; color: var(--muted); }
+@media (max-width: 760px) { .promise-list { grid-template-columns: 1fr; gap: 24px; } }
