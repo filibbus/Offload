@@ -11,6 +11,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 <!-- In the owner's and crew alpha builds only. Move a line into Unreleased once the owner has tested
 it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
 
+- **Check before you leave** (alpha). When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged or cut short, no sound, no recorder audio, or an odd frame rate. It can't judge focus or how the sound is.
 - **Star the good takes on set** (alpha, Resolve Studio). Star clips and add a short note, even while the card copies. Send to Resolve puts them in a Selects bin with your notes on them.
 - **Pick clips under each day** (alpha). On the card screen, untick a clip or photo to leave it on the card. The day's box ticks or unticks them all. A card with clips left on it still says Don't format.
 - **Main drive missing? Keep editing from the second copy** (alpha, Resolve Studio). On the shoot, choose Use the second copy in Resolve. The clips switch over; timelines and grades stay as they are. Switch back the same way.
