@@ -36,6 +36,9 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 - **Free Resolve or Resolve Studio?** Settings › DaVinci Resolve now says what works with each version, and the Send to Resolve window says it needs Studio. If Resolve won't let Wharf in, the message no longer sends free users to a setting they don't have.
 - **Finished videos and photos have their own folders.** New shoots get Exports › Videos and Exports › Photos (only the ones they'll use), and Send to Resolve sets the Deliver page to Videos, so films no longer land loose in Exports. Shoots you already have get Videos the next time you send them to Resolve; nothing already in Exports is moved.
 
+### Fixed
+- **Log conversion now works on shoots already in Resolve.** Ticking the Dailies timeline and log conversion used to do nothing when the clips had been sent before. Projects that use Resolve's colour management are now told which clips are log, instead of leaving them flat. New projects get the colour space for the computer: Rec.709-A on a Mac, Rec.709 Gamma 2.4 on Windows. Clips you've graded are left alone.
+
 ## [0.4.2-beta.1] - 2026-12-17
 
 ### Added
