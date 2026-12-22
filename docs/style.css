@@ -148,8 +148,6 @@ section { padding: 96px 0; }
 .chips li { padding: 8px 15px; border-radius: 999px; background: transparent; border: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
 /* Price */
-.price { padding: 40px 0; }
-.price-card { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; padding: 48px 52px; border-radius: 28px; background: linear-gradient(135deg, rgba(240, 96, 31, .2), rgba(255, 255, 255, .03) 60%); border: 1px solid rgba(240, 96, 31, .35); }
 
 /* FAQ */
 .faq details { border-bottom: 1px solid var(--line); }
@@ -234,7 +232,6 @@ section { padding: 96px 0; }
   .ticks.cols { grid-template-columns: 1fr 1fr; }
   .proof { grid-template-columns: 1fr 1fr; }
   .dl-grid { grid-template-columns: 1fr; max-width: 420px; }
-  .price-card { padding: 32px; }
 }
 @media (max-width: 600px) {
   .grid, .ticks.cols { grid-template-columns: 1fr; }
@@ -277,3 +274,15 @@ section { padding: 96px 0; }
 .promise-list h3 { margin: 0 0 8px; font-size: 18px; }
 .promise-list p { margin: 0; color: var(--muted); }
 @media (max-width: 760px) { .promise-list { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Plans */
+.plan-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
+.plan-list header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.plan-list h3 { margin: 0; font-size: 20px; }
+.plan-list header span { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.plan-list .yes { color: var(--ok); }
+.plan-list .soon { color: var(--muted); }
+.plan-list p { margin: 8px 0 16px; color: var(--muted); }
+.plan-list ul { list-style: none; margin: 0; padding: 0; }
+.plan-list li { padding: 9px 0; border-top: 1px solid var(--line); }
+@media (max-width: 860px) { .plan-list { grid-template-columns: 1fr; gap: 36px; } }

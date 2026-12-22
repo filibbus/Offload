@@ -122,7 +122,7 @@
     })
     .catch(offline);
 
-  // "Get a free Pro beta code": sends the request to the licence server, where it waits for the owner.
+  // "Get a free beta code": sends the request to the licence server, where it waits for the owner.
   // text/plain keeps it a simple request (no preflight); the server reads JSON either way.
   const SIGNUP = 'https://wharf-licences.wharfapp.workers.dev/v1/signup';
   const form = $('#beta-form');
