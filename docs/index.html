@@ -98,7 +98,7 @@
             <h3>Pick the shoot</h3>
             <p>Business for a client or Personal. Photos, video or both. You see the exact folder before a single file is copied:</p>
             <p class="path"><code>Business › Northwind Coffee › 2026-12-03 Winter menu launch › Footage › Sony FX3 › Card 01</code></p>
-            <p class="muted small">Shooting over several days? Make it a multi-day shoot: each day's clips go into their own Day 1, Day 2… folder, and you can tick which days to back up.</p>
+            <p class="muted small">Shooting over several days? Make it a multi-day shoot: each day's clips go into their own Day 1, Day 2… folder, and you can tick which days to back up, or untick single clips.</p>
           </div>
           <figure class="shot"><img src="images/multiday.jpg" width="1800" height="1125" loading="lazy" alt="A multi-day shoot: the card's clips grouped into Day 1 and Day 2 with a tick for each day, timecode, length and format for every clip, and the Back up button in the bar along the bottom" /></figure>
         </div>
@@ -107,7 +107,7 @@
           <div class="copy">
             <span class="n">3</span>
             <h3>Wait for the green tick</h3>
-            <p>The card is read once and written to every drive. Each copy is read back and its checksum compared with the card's. Only then does Wharf say it's safe to eject, and a backup report is saved with the shoot.</p>
+            <p>The card is read once and written to every drive. Each copy is read back from the drive itself, not the computer's memory, and its checksum compared with the card's. Only then does Wharf say it's safe to eject, and a backup report is saved with the shoot.</p>
           </div>
           <figure class="shot"><img src="images/done.jpg" width="1800" height="1125" loading="lazy" alt="Backed up and verified on both drives: 22 files into Northwind Coffee, Winter menu launch, then the question 'Is this shoot finished?' with Yes, it's wrapped, Still shooting and I need the card now" /></figure>
         </div>
@@ -150,7 +150,7 @@
               <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Photos</b><small>by camera and card</small></span></li>
               <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Audio</b><small>from your recorders</small></span></li>
               <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Assets</b><small>music, voiceover, LUTs</small></span></li>
-              <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Exports</b><small>finished films</small></span></li>
+              <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Exports</b><small>finished videos and photos</small></span></li>
             </ul></li></ul></li></ul></li>
           </ul>
         </div>
@@ -167,8 +167,10 @@
         </header>
         <div class="grid">
           <article><div class="ic">✓</div><h3>Every copy verified</h3><p>Byte-for-byte SHA-256 checks on every destination before anything is called safe.</p></article>
+          <article><div class="ic">!</div><h3>Check before you leave</h3><p>When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged, cut short, no sound or an odd frame rate.</p></article>
           <article><div class="ic">⧉</div><h3>Second drive, same pass</h3><p>Mirror to another drive while you copy. The card is still read only once.</p></article>
           <article><div class="ic">⇄</div><h3>Only what's new</h3><p>Files are known by their content, not their name. Plug a card in again and only new clips copy.</p></article>
+          <article><div class="ic">☑</div><h3>Pick clips if you want to</h3><p>Everything is ticked to start with. Leave a clip out and Wharf keeps telling you not to format that card.</p></article>
           <article><div class="ic">⌕</div><h3>Search every backup</h3><p>“northwind s-log3”, “vertical 4k”, “raw”. Finds files with thumbnails, even with the drives unplugged.</p></article>
           <article><div class="ic">▤</div><h3>Reports for clients</h3><p>A PDF summary and a CSV with every file's checksum, saved in the shoot's Reports folder.</p></article>
           <article><div class="ic">▶</div><h3>Proxies in the background</h3><p>1080p ProRes Proxy or H.264, made from the backup so the card can go back in the camera.</p></article>
@@ -177,6 +179,8 @@
           <article><div class="ic">◎</div><h3>Cinema RAW cards</h3><p>RED R3D, ARRIRAW, Blackmagic RAW, Canon Cinema RAW Light and Nikon N-RAW are backed up and named by camera.</p></article>
           <article><div class="ic">☾</div><h3>Survives the unexpected</h3><p>Drive full, card pulled, power cut: Wharf stops cleanly and finishes into the same folder next time.</p></article>
           <article><div class="ic">🔒</div><h3>Read-only on cards</h3><p>Never writes to, renames or deletes anything on a card. Your library stays on your computer.</p></article>
+          <article><div class="ic">▭</div><h3>Folders named your way</h3><p>Date first or name first, set separately for video and photo shoots.</p></article>
+          <article><div class="ic">▷</div><h3>A place for finished work</h3><p>Exports has its own Videos and Photos folders, so the final files stay with the shoot they came from.</p></article>
           <article><div class="ic">▣</div><h3>Photos to Lightroom</h3><p>Photo cards go straight into Lightroom Classic: added in place, a collection per shoot, raw and JPEG stacked.</p></article>
         </div>
       </div>
@@ -213,10 +217,10 @@
           <li>Proxies linked automatically</li>
           <li>Recorder audio synced by timecode or waveform, your choice</li>
           <li>Clips in bins only, so your timelines stay yours</li>
-          <li>Optional Dailies timeline and LUT on log footage</li>
-          <li>Deliver set to the shoot's Exports folder</li>
+          <li>Optional Dailies timeline, in the order you filmed</li>
+          <li>Deliver set to the shoot's Exports › Videos folder</li>
         </ul>
-        <figure class="shot resolve-shot"><img src="images/resolve.jpg" width="1800" height="1125" loading="lazy" alt="The Send to DaVinci Resolve window for Winter menu launch: project name, 3840 × 2160 at 23.976 fps from the footage, horizontal or vertical, Add recorded audio, and an optional Dailies timeline and LUT" /></figure>
+        <figure class="shot resolve-shot"><img src="images/resolve.jpg" width="1800" height="1125" loading="lazy" alt="The Send to DaVinci Resolve window for Winter menu launch: project name, 3840 × 2160 at 23.976 fps from the footage, horizontal or vertical, Add recorded audio, and an optional Dailies timeline" /></figure>
         <ul class="chips">
           <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series, H6 &amp; H5studio</li><li>Tascam DR-10L &amp; Portacapture X8</li><li>Sound Devices MixPre, 833 &amp; 888</li><li>Deity PR-2</li><li>any Broadcast WAV recorder</li>
         </ul>
@@ -232,7 +236,7 @@
           <p class="sub">Backing up, checking, filing and searching work with any editing app, or none. Sending a shoot straight into your app depends on which one you have.</p>
         </header>
         <div class="works-list">
-          <article><h3>DaVinci Resolve Studio</h3><p class="yes">Send to Resolve works</p><p>Bins, reel names, proxies, synced audio and LUTs, set up for you. Resolve 21.1 or newer comes with everything Wharf needs.</p></article>
+          <article><h3>DaVinci Resolve Studio</h3><p class="yes">Send to Resolve works</p><p>Bins, reel names, proxies, synced audio, music and voiceover, set up for you. Your colour is left alone. Resolve 21.1 or newer comes with everything Wharf needs.</p></article>
           <article><h3>DaVinci Resolve (free)</h3><p class="no">No Send to Resolve</p><p>Blackmagic only lets other apps control the Studio version. Drag the shoot's folders into the Media page instead.</p></article>
           <article><h3>Lightroom Classic</h3><p class="yes">Send to Lightroom works</p><p>Photos are added where Wharf saved them, with a collection for each shoot.</p></article>
           <article><h3>Lightroom (not Classic)</h3><p class="no">No Send to Lightroom</p><p>It doesn't take plug-ins like ours. Add the shoot's Photos folder yourself.</p></article>
@@ -249,7 +253,7 @@
           <div>
             <p class="eyebrow">Price</p>
             <h2>Backing up is free</h2>
-            <p class="sub"><b>Free, with no code:</b> verified copies to one or two drives, filing by client and shoot, the card log, search, and "safe to format". On as many Macs and PCs as you like, with no account and no sign-in.</p>
+            <p class="sub"><b>Free, with no code:</b> verified copies to one or two drives, filing by client and shoot, picking clips, a check before you leave, the card log, search, and "safe to format". On as many Macs and PCs as you like, with no account and no sign-in.</p>
             <p class="sub"><b>Pro:</b> Send to Resolve, Lightroom Classic, proxies, backup reports for clients, cloud copy and rename on backup. During the beta, Pro is unlocked with a code from us: <a href="#beta">ask for one free</a>. Paid Pro comes later.</p>
             <p class="sub">Nothing is sent anywhere unless you turn on cloud copy or crash reports.</p>
           </div>
@@ -291,7 +295,7 @@
         <details><summary>How do I know the copy is good?</summary><p>After copying, Wharf reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
         <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Wharf stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
         <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. Over 140 cameras and recorders are recognised, from RED, ARRI, Sony (including VENICE and the FX line), Canon's C-series and EOS R, Blackmagic, Panasonic, Nikon, Fujifilm, DJI, GoPro, Insta360 and Atomos. Most are named from their own files; for a few, like RED, Wharf knows the brand from the R3D files and you pick the model once. The camera's own thumbnail files are left out of your backup.</p></details>
-        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio (not the free version), Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Offload plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
+        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio (not the free version), Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Wharf plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
         <details><summary>How do I sync audio from a separate recorder?</summary><p>Back up the recorder's card (or a folder of its files) into the same shoot, like a camera card. When you send the shoot to Resolve, choose timecode, waveform, or timecode then waveform, and the audio is attached to each clip in its bin. Timecode needs a recorder that writes it, like RØDE Wireless PRO, Deity or Zoom F-series; waveform works with any recorder as long as the camera recorded scratch audio.</p></details>
         <details><summary>Does Wharf send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Wharf sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
         <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
