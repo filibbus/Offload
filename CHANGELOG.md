@@ -12,9 +12,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
 
 - **Project file for the free Resolve** (alpha). On the shoot, choose Project file for Resolve, then import it with File › Import › Timeline. Your clips arrive on a timeline in the order you filmed them, recorder audio on a track underneath, and starred clips in a second file. Bins, LUTs and automatic sync still need Send to Resolve and Studio.
-- **Check before you leave** (alpha). When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged or cut short, no sound, no recorder audio, or an odd frame rate. It can't judge focus or how the sound is.
 - **Star the good takes on set** (alpha, Resolve Studio). Star clips and add a short note, even while the card copies. Send to Resolve puts them in a Selects bin with your notes on them.
-- **Pick clips under each day** (alpha). On the card screen, untick a clip or photo to leave it on the card. The day's box ticks or unticks them all. A card with clips left on it still says Don't format.
 - **Main drive missing? Keep editing from the second copy** (alpha, Resolve Studio). On the shoot, choose Use the second copy in Resolve. The clips switch over; timelines and grades stay as they are. Switch back the same way.
 - **See what each plan will include** (alpha). Settings › Plans lists Free, Creator and Professional. The two paid plans are coming soon; codes still unlock everything that works today.
 - **FTP from camera: live preview** (alpha). Photos appear on the FTP page as they arrive from the camera; click one to see it large. **End FTP session** stops the server once everything has arrived and been verified, wraps the shoot and offers Send to Lightroom.
@@ -25,6 +23,10 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 - **Group clips for grading** (alpha, Pro). Clips shot in the same conditions go into one Resolve colour group, so a power grade on Group Pre-Clip changes all of them. Wharf matches them on picture profile, ISO, white balance, time and the colour of a frame, and never mixes cameras, even two of the same model. Use the button on the Shoots page for the timeline open in Resolve: it shows the groups first and changes nothing until you confirm. Or tick it in the Send to Resolve window to group the Dailies timeline. It never touches a grade, clips you've already grouped stay where they are, and running it again only adds new clips. Sony clips only for now; others are listed and left ungrouped.
 
 ## [Unreleased]
+
+### Added
+- **Check before you leave**. When a card finishes, Wharf names clips worth another look while you can still reshoot: damaged or cut short, no sound, no recorder audio, or an odd frame rate. It can't judge focus or how the sound is.
+- **Pick clips under each day**. On the card screen, untick a clip or photo to leave it on the card. The day's box ticks or unticks them all. A card with clips left on it still says Don't format.
 
 ### Improved
 - **A stricter check after copying.** Wharf now reads each copy back from the drive itself. Before, the computer could answer from its own memory, so a drive that stored a file wrongly could have passed. This covers card backups, second copies and FTP. If a drive won't allow it, Wharf tells you.
