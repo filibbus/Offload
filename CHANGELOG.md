@@ -11,6 +11,8 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 <!-- In the owner's and crew alpha builds only. Move a line into Unreleased once the owner has tested
 it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
 
+- **Pick where the film is going** (alpha, Resolve Studio). In the Send to Resolve window, choose YouTube, YouTube Shorts, Instagram, TikTok, X or Facebook. The project gets the right size, and each place gets an export preset on the Deliver page. Presets you've changed are never replaced.
+- **Vertical and horizontal from one edit** (alpha, Resolve Studio). When the edit is done, open it in Resolve and choose Make another version on the Shoots page. Wharf copies the timeline in the new shape and Resolve's Smart Reframe keeps the subject in frame. Your edit isn't changed. Later changes to one version don't reach the other, and titles need moving by hand.
 - **Project file for the free Resolve** (alpha). On the shoot, choose Project file for Resolve, then import it with File › Import › Timeline. Your clips arrive on a timeline in the order you filmed them, recorder audio on a track underneath, and starred clips in a second file. Bins and automatic sync still need Send to Resolve and Studio.
 - **Star the good takes on set** (alpha, Resolve Studio). Star clips and add a short note, even while the card copies. Send to Resolve puts them in a Selects bin with your notes on them.
 - **Main drive missing? Keep editing from the second copy** (alpha, Resolve Studio). On the shoot, choose Use the second copy in Resolve. The clips switch over; timelines and grades stay as they are. Switch back the same way.
