@@ -260,3 +260,14 @@ section { padding: 96px 0; }
 .legal li { margin: 6px 0; }
 .legal a { color: var(--accent-2); }
 .legal .updated { font-size: 14px; margin-top: 18px; }
+
+/* What works with your editing app */
+.works-list { border-top: 1px solid var(--line); }
+.works-list article { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(170px, .8fr) 2fr; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.works-list h3, .works-list p { margin: 0; }
+.works-list h3 { font-size: 17px; }
+.works-list p { color: var(--muted); }
+.works-list .yes { color: var(--ok); font-weight: 600; }
+.works-list .no { color: var(--text); font-weight: 600; }
+.works-note { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+@media (max-width: 760px) { .works-list article { grid-template-columns: 1fr; } }

@@ -207,6 +207,25 @@
       </div>
     </section>
 
+    <!-- What each editing app can take from Wharf. Only released features: keep it in step with Settings › General in the app. -->
+    <section class="works" id="works-with">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow">Works with</p>
+          <h2>What works with your editing app</h2>
+          <p class="sub">Backing up, checking, filing and searching work with any editing app, or none. Sending a shoot straight into your app depends on which one you have.</p>
+        </header>
+        <div class="works-list">
+          <article><h3>DaVinci Resolve Studio</h3><p class="yes">Send to Resolve works</p><p>Bins, reel names, proxies, synced audio and LUTs, set up for you. Resolve 21.1 or newer comes with everything Wharf needs.</p></article>
+          <article><h3>DaVinci Resolve (free)</h3><p class="no">No Send to Resolve</p><p>Blackmagic only lets other apps control the Studio version. Drag the shoot's folders into the Media page instead.</p></article>
+          <article><h3>Lightroom Classic</h3><p class="yes">Send to Lightroom works</p><p>Photos are added where Wharf saved them, with a collection for each shoot.</p></article>
+          <article><h3>Lightroom (not Classic)</h3><p class="no">No Send to Lightroom</p><p>It doesn't take plug-ins like ours. Add the shoot's Photos folder yourself.</p></article>
+          <article><h3>Premiere Pro, Final Cut Pro and others</h3><p class="no">No send button</p><p>Import the shoot's folders as usual. They're sorted by camera and card.</p></article>
+        </div>
+        <p class="works-note">Send to Resolve and Send to Lightroom are part of Pro. Check your version before you ask for a code.</p>
+      </div>
+    </section>
+
     <!-- Pricing -->
     <section class="price">
       <div class="wrap">
@@ -256,7 +275,7 @@
         <details><summary>How do I know the copy is good?</summary><p>After copying, Wharf reads every file back from each drive and compares its SHA-256 checksum with the card's. A file only counts as backed up when every copy matches. The backup report lists each checksum.</p></details>
         <details><summary>What happens if a drive fills up or a card gets pulled?</summary><p>Wharf stops straight away, says why, and removes half-written files. Back the card up again and it finishes into the same folder, copying only what's missing.</p></details>
         <details><summary>Which cameras does it work with?</summary><p>Anything that records to a card. Over 140 cameras and recorders are recognised, from RED, ARRI, Sony (including VENICE and the FX line), Canon's C-series and EOS R, Blackmagic, Panasonic, Nikon, Fujifilm, DJI, GoPro, Insta360 and Atomos. Most are named from their own files; for a few, like RED, Wharf knows the brand from the R3D files and you pick the model once. The camera's own thumbnail files are left out of your backup.</p></details>
-        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio, Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Offload plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
+        <details><summary>Do I need DaVinci Resolve or Lightroom?</summary><p>No. Both are optional; Wharf is a backup app first. If you use Resolve Studio (not the free version), Send to Resolve builds the project for you, with clips in bins and nothing put on a timeline unless you ask. If you use Lightroom Classic, a small Offload plug-in adds your photos to the catalog where Wharf saved them, with no second copy. Turn off Lightroom's own import dialog for memory cards (Preferences › General) so it doesn't offer to import and eject a card before Wharf has backed it up.</p></details>
         <details><summary>How do I sync audio from a separate recorder?</summary><p>Back up the recorder's card (or a folder of its files) into the same shoot, like a camera card. When you send the shoot to Resolve, choose timecode, waveform, or timecode then waveform, and the audio is attached to each clip in its bin. Timecode needs a recorder that writes it, like RØDE Wireless PRO, Deity or Zoom F-series; waveform works with any recorder as long as the camera recorded scratch audio.</p></details>
         <details><summary>Does Wharf send anything about me or my footage?</summary><p>No footage, file names, client or shoot names, card labels, settings or keys ever leave your computer. If you agree, Wharf sends crash reports and, separately, anonymous numbers about each backup (size, time, speed, card type) to help fix bugs and make it faster. Paths and names are removed first. Both are off until you say yes, and you can change them any time in Settings.</p></details>
         <details><summary>Where does cloud copy upload to?</summary><p>Only to the S3-compatible bucket you set up yourself. The secret key is kept in your system keychain, and files already uploaded are skipped.</p></details>
