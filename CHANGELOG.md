@@ -14,6 +14,9 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 - **One app for every plan.** The code you enter decides what opens, so there's never a different version to install. With no code, Wharf is free and backs up your cards.
 - If you have a tester code, it now says Professional at the bottom of the sidebar. It opens the same features as before.
 
+### Fixed
+- **The black window.** Sometimes Wharf opened with nothing in its window or the menu bar one, and stayed that way until you quit it. It now notices and loads them again by itself.
+
 ## [0.4.5-beta.1] - 2026-12-22
 
 ### Added
