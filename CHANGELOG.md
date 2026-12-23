@@ -8,6 +8,9 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Improved
+- The files you download are now called Wharf too: `Wharf-<version>-mac-arm64.dmg`, `Wharf-<version>-mac-x64.dmg` and `Wharf-Setup-<version>.exe`.
+
 ## [0.4.6-beta.1] - 2026-12-23
 
 **Required update.** Older betas can't start a new backup until this is installed. It's the last time an update will hold up a backup: from this version on, a required update only pauses the paid features until it's in.
