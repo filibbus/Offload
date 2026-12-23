@@ -11,6 +11,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 <!-- In the owner's and crew alpha builds only. Move a line into Unreleased once the owner has tested
 it and says it can go to testers; `npm run release` only publishes what's under Unreleased. -->
 
+- **A revoked code goes back to Free on the alpha too** (alpha). At its next check-in the copy loses the paid and alpha features; backing up keeps working. Your own computer stays open.
 - **Learn** (alpha). Short guides to the basics: your first backup, your folders, when a card is safe to format, keeping two copies and editing in your own app. Each has a button that opens the right screen. New copies start with a three-step intro you can skip. Hide Learn any time in Settings › General.
 - **A-roll and B-roll folders** (alpha, Creator). On the Shoots page, A-roll and B-roll puts the clips with people talking in one folder and the rest in another, inside the shoot, for whichever app you edit in. The backed-up clips stay where they are and it takes no extra space. Drag a clip to the other folder and it stays there, and your Resolve bins follow. exFAT drives can't do this, and the app says so.
 - **Pick where the film is going** (alpha, Resolve Studio). In the Send to Resolve window, choose YouTube, YouTube Shorts, Instagram, TikTok, X or Facebook. The project gets the right size, and each place gets an export preset on the Deliver page. Presets you've changed are never replaced.
