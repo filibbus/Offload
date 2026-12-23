@@ -146,6 +146,42 @@
     if ($('#hero-fine')) $('#hero-fine').textContent = 'Wharf runs on Mac and Windows. Free to back up, no code needed.';
   }
 
+  // Home page: how it works, one tab at a time. A link to a part (#folders, #resolve…) opens its tab.
+  const tabBar = $('.tabs');
+  if (tabBar) {
+    const tabs = $$('[role=tab]', tabBar);
+    const panels = tabs.map((t) => document.getElementById(t.dataset.tab));
+    const pick = (id) => tabs.forEach((t, i) => {
+      const on = t.dataset.tab === id;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      panels[i].hidden = !on;
+    });
+    tabs.forEach((t, i) => { t.id = `tab-${t.dataset.tab}`; panels[i].setAttribute('role', 'tabpanel'); panels[i].setAttribute('aria-labelledby', t.id); });
+    tabBar.hidden = false;
+    tabBar.parentElement.classList.add('tabbed');
+    tabBar.addEventListener('click', (e) => { const t = e.target.closest('[role=tab]'); if (t) pick(t.dataset.tab); });
+    tabBar.addEventListener('keydown', (e) => {
+      const i = tabs.indexOf(document.activeElement);
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (i < 0 || to === undefined) return;
+      e.preventDefault();
+      const t = tabs[(to + tabs.length) % tabs.length];
+      pick(t.dataset.tab); t.focus();
+    });
+    const fromLink = (hash) => {
+      const id = hash.slice(1);
+      if (!tabs.some((t) => t.dataset.tab === id)) return false;
+      pick(id);
+      $('#how-it-works').scrollIntoView();
+      return true;
+    };
+    pick(tabs[0].dataset.tab);
+    fromLink(location.hash);
+    window.addEventListener('hashchange', () => fromLink(location.hash));
+    document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#"]'); if (a && fromLink(a.hash)) { e.preventDefault(); history.replaceState(null, '', a.hash); } });
+  }
+
   // The phone menu: close it after a choice, a tap outside, or Escape.
   const menu = $('.menu');
   if (menu) {

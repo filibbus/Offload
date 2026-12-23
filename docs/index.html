@@ -29,6 +29,7 @@
         <a href="#features">Features</a>
         <a href="plans.html">Plans</a>
         <a href="help.html">Help</a>
+        <a href="https://discord.gg/SRCYFMVd5K" rel="noopener">Discord</a>
       </nav>
       <a class="btn primary small" href="#download">Download</a>
       <details class="menu">
@@ -38,6 +39,7 @@
           <a href="#features">Features</a>
           <a href="plans.html">Plans</a>
           <a href="help.html">Help</a>
+          <a href="https://discord.gg/SRCYFMVd5K" rel="noopener">Discord</a>
         </nav>
       </details>
     </div>
@@ -56,10 +58,17 @@
         </div>
         <div class="cta center" id="hero-cta" data-computer>
           <a class="btn primary big" href="https://github.com/filibbus/wharf/releases" data-dl="auto">Download Wharf</a>
-          <a class="btn ghost big" href="#how-it-works">How it works</a>
         </div>
-        <p class="fine rename-note">Offload is now called Wharf. Same app, same data, same downloads.</p>
         <p class="fine" id="hero-fine">Free to back up, no code needed · macOS 12+ and Windows 10/11</p>
+        <a class="join" href="https://discord.gg/SRCYFMVd5K" rel="noopener"><b>New</b><span>The Wharf community is on Discord. Come and join us</span></a>
+        <nav class="quick" aria-label="Quick links">
+          <a href="#how-it-works"><b>How it works</b><span>See it in pictures</span></a>
+          <a href="#folders"><b>Folders</b><span>Built for you</span></a>
+          <a href="plans.html"><b>What's free</b><span>And what's coming</span></a>
+          <a href="tutorials.html"><b>Tutorials</b><span>Your first backup</span></a>
+          <a href="help.html"><b>Help</b><span>Common questions</span></a>
+          <a href="help.html#updates"><b>What's new</b><span>Latest version</span></a>
+        </nav>
       </div>
       <div class="wrap">
         <figure class="shot hero-shot">
@@ -74,18 +83,25 @@
       </div>
     </section>
 
-    <!-- How it works -->
+    <!-- How it works: one tab at a time (site.js). Without scripts, every part shows. -->
     <section class="how" id="how-it-works">
       <div class="wrap">
         <header class="head">
           <p class="eyebrow">How it works</p>
           <h2>Plug in. Pick the shoot. Eject.</h2>
-          <p class="sub">The same careful routine at the end of every shoot day, without the checklist.</p>
         </header>
+        <div class="tabs" role="tablist" aria-label="What Wharf does" hidden>
+          <button type="button" role="tab" data-tab="plug-in" aria-controls="plug-in">Plug in</button>
+          <button type="button" role="tab" data-tab="pick-the-shoot" aria-controls="pick-the-shoot">Pick the shoot</button>
+          <button type="button" role="tab" data-tab="copy-and-check" aria-controls="copy-and-check">Copy and check</button>
+          <button type="button" role="tab" data-tab="safe-to-format" aria-controls="safe-to-format">Safe to format</button>
+          <button type="button" role="tab" data-tab="folders" aria-controls="folders">Folders</button>
+          <button type="button" role="tab" data-tab="search" aria-controls="search">Search</button>
+          <button type="button" role="tab" data-tab="resolve" aria-controls="resolve">Resolve</button>
+        </div>
 
-        <div class="step">
+        <div class="step panel" id="plug-in">
           <div class="copy">
-            <span class="n">1</span>
             <h3>Plug in the card</h3>
             <p>Wharf pops up from the menu bar the moment a card goes in. It counts what isn't backed up yet, names the camera from the clips themselves, and shows what's on it: format, resolution, frame rate, log curve, vertical clips, RAW or JPEG.</p>
             <p class="muted small">Already backed up some of it? It says which shoot those files are in and only copies what's new.</p>
@@ -95,9 +111,8 @@
           </div>
         </div>
 
-        <div class="step flip">
+        <div class="step panel" id="pick-the-shoot">
           <div class="copy">
-            <span class="n">2</span>
             <h3>Pick the shoot</h3>
             <p>Business for a client or Personal. Photos, video or both. You see the exact folder before a single file is copied:</p>
             <p class="path"><code>Business › Northwind Coffee › 2026-12-03 Winter menu launch › Footage › Sony FX3 › Card 01</code></p>
@@ -106,18 +121,16 @@
           <figure class="shot"><img src="images/multiday.jpg" width="1800" height="1125" loading="lazy" alt="A multi-day shoot: the card's clips grouped into Day 1 and Day 2 with a tick for each day, timecode, length and format for every clip, and the Back up button in the bar along the bottom" /></figure>
         </div>
 
-        <div class="step">
+        <div class="step panel" id="copy-and-check">
           <div class="copy">
-            <span class="n">3</span>
             <h3>Wait for the green tick</h3>
             <p>The card is read once and written to every drive. Each copy is read back from the drive itself, not the computer's memory, and its checksum compared with the card's. Only then does Wharf say it's safe to eject, and a backup report is saved with the shoot.</p>
           </div>
           <figure class="shot"><img src="images/done.jpg" width="1800" height="1125" loading="lazy" alt="Backed up and verified: 22 files into Northwind Coffee, Harbour promo, with a green message that it's safe to eject and a reminder to keep the card until there's a copy on a second drive" /></figure>
         </div>
 
-        <div class="step flip">
+        <div class="step panel" id="safe-to-format">
           <div class="copy">
-            <span class="n">4</span>
             <h3>Know which cards to format</h3>
             <p>The card log keeps every card you've backed up, by shoot. Green means it's verified on two drives and the shoot is wrapped, so it's safe to format in the camera. Orange means keep it for now. Red means don't format: it has files that aren't backed up.</p>
             <p class="muted small">Need a card back mid-shoot? Clear it early with "I need it now". Wharf never formats or erases a card itself.</p>
@@ -125,18 +138,12 @@
           <figure class="shot"><img src="images/cardlog.jpg" width="1800" height="1125" loading="lazy" alt="The card log: three cards from a wrapped shoot are safe to format in camera, two are to keep for now, and one that's plugged in isn't backed up, so don't format it" /></figure>
         </div>
 
-      </div>
-    </section>
-
-    <!-- Project folders -->
-    <section class="folders" id="folders">
-      <div class="wrap split-in">
-        <div>
-          <p class="eyebrow">Project folders</p>
-          <h2>Not just a backup.</h2>
-          <p class="sub">Name the shoot once. Wharf builds its folders and files every clip where it belongs, so the project is ready to edit when the card is done.</p>
-          <p class="muted">Every shoot gets the same layout: by client, then by shoot. The next card goes in beside the last one, with its own numbered folder.</p>
-          <p class="muted">They're normal folders, so they work with Premiere Pro, Final Cut Pro, CapCut or anything else.</p>
+        <div class="step panel" id="folders">
+        <div class="copy">
+          <h3>The folders are done too</h3>
+          <p>Name the shoot once. Wharf builds its folders and files every clip where it belongs, so the project is ready to edit when the card is done.</p>
+          <p class="small">Every shoot gets the same layout: by client, then by shoot. The next card goes in beside the last one, with its own numbered folder.</p>
+          <p class="small">They're normal folders, so they work with Premiere Pro, Final Cut Pro, CapCut or anything else.</p>
           <a class="btn ghost" href="folders.html">How the folders work</a>
           <a class="btn ghost" href="tutorials.html">Tutorials</a>
         </div>
@@ -150,6 +157,35 @@
               <li><span class="row"><svg width="22" height="18" viewBox="0 0 24 20" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>Exports</b><small>finished videos and photos</small></span></li>
             </ul></li></ul></li></ul></li>
           </ul>
+        </div>
+        </div>
+
+        <div class="step panel" id="search">
+        <div class="copy">
+          <h3>Find the clip, not the drive</h3>
+          <p>Type what you remember: client, shoot, camera, lens, 4K, 25p, S-Log3, vertical, RAW. Wharf knows every file it has ever backed up and shows you where it lives.</p>
+        </div>
+        <figure class="shot"><img src="images/search.jpg" width="1800" height="1125" loading="lazy" alt="Search results for 'northwind s-log3': eight clips with thumbnails and their format details" /></figure>
+        </div>
+
+        <div class="step panel" id="resolve">
+          <div class="copy">
+            <h3>From card to Resolve in one click</h3>
+            <p>Pick the size, frame rate and how to sync sound. Wharf builds the project:</p>
+            <ul class="plain-ticks">
+          <li>Bins per camera and card, with reel names</li>
+          <li>Proxies linked automatically</li>
+          <li>Recorder audio synced by timecode or waveform, your choice</li>
+          <li>Clips in bins only, so your timelines stay yours</li>
+          <li>Optional Dailies timeline, in the order you filmed</li>
+          <li>Deliver set to the shoot's Exports › Videos folder</li>
+        </ul>
+            <p class="small">Send to Resolve is part of Creator, and syncing sound is part of Professional. Both are coming soon, and need DaVinci Resolve Studio. <a class="link" href="plans.html#works-with">What works with your app</a></p>
+            <details class="recorders"><summary>Sound recorders it works with</summary><ul class="chips">
+          <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series, H6 &amp; H5studio</li><li>Tascam DR-10L &amp; Portacapture X8</li><li>Sound Devices MixPre, 833 &amp; 888</li><li>Deity PR-2</li><li>any Broadcast WAV recorder</li>
+        </ul></details>
+          </div>
+          <figure class="shot"><img src="images/resolve.jpg" width="1140" height="920" loading="lazy" alt="The Send to DaVinci Resolve window for Winter menu launch: project name, 3840 × 2160 at 23.976 fps from the footage, horizontal or vertical, Add recorded audio, and an optional Dailies timeline" /></figure>
         </div>
       </div>
     </section>
@@ -188,42 +224,6 @@
       </div>
     </section>
 
-    <!-- Search -->
-    <section class="search-sec">
-      <div class="wrap split-in">
-        <div class="copy">
-          <p class="eyebrow">Search</p>
-          <h2>Find the clip, not the drive</h2>
-          <p class="sub">Type what you remember: client, shoot, camera, lens, 4K, 25p, S-Log3, vertical, RAW. Wharf knows every file it has ever backed up and shows you where it lives.</p>
-        </div>
-        <figure class="shot"><img src="images/search.jpg" width="1800" height="1125" loading="lazy" alt="Search results for 'northwind s-log3': eight clips with thumbnails and their format details" /></figure>
-      </div>
-    </section>
-
-    <!-- Resolve -->
-    <section class="resolve" id="resolve">
-      <div class="wrap">
-        <header class="head">
-          <p class="eyebrow">DaVinci Resolve</p>
-          <h2>From card to Resolve in one click</h2>
-          <p class="sub">Send to Resolve asks for the project name, timeline resolution (your footage's own, a preset, or any custom size), frame rate and how to sync audio, then builds:</p>
-        </header>
-        <ul class="ticks cols">
-          <li>Bins per camera and card, with reel names</li>
-          <li>Proxies linked automatically</li>
-          <li>Recorder audio synced by timecode or waveform, your choice</li>
-          <li>Clips in bins only, so your timelines stay yours</li>
-          <li>Optional Dailies timeline, in the order you filmed</li>
-          <li>Deliver set to the shoot's Exports › Videos folder</li>
-        </ul>
-        <figure class="shot resolve-shot"><img src="images/resolve.jpg" width="1800" height="1125" loading="lazy" alt="The Send to DaVinci Resolve window for Winter menu launch: project name, 3840 × 2160 at 23.976 fps from the footage, horizontal or vertical, Add recorded audio, and an optional Dailies timeline" /></figure>
-        <p class="works-note">Needs DaVinci Resolve Studio. <a href="plans.html#works-with">What works with your editing app</a></p>
-        <ul class="chips">
-          <li>RØDE Wireless PRO</li><li>DJI Mic 2 &amp; 3</li><li>Hollyland Lark Max</li><li>Deity THEOS</li><li>Tentacle Track E</li><li>Zoom F-series, H6 &amp; H5studio</li><li>Tascam DR-10L &amp; Portacapture X8</li><li>Sound Devices MixPre, 833 &amp; 888</li><li>Deity PR-2</li><li>any Broadcast WAV recorder</li>
-        </ul>
-      </div>
-    </section>
-
     <!-- Plans in brief. The lists are on plans.html. -->
     <section class="works brief" id="plans-brief">
       <div class="wrap">
@@ -246,14 +246,22 @@
 
     <!-- Community: the Discord server. -->
     <section class="works brief" id="community">
-      <div class="wrap">
+      <div class="wrap community">
+        <div>
         <header class="head">
           <p class="eyebrow">Community</p>
-          <h2>Help decide what Wharf does next</h2>
-          <p class="sub">Report a bug, share an idea or show what you're shooting. The person who makes Wharf reads every message.</p>
+          <h2>Join the community on Discord</h2>
+          <p class="sub">A friendly place for filmmakers and creators. It's free, and the person who makes Wharf reads every message.</p>
         </header>
+        <div class="plan-list">
+          <article><header><h3>Show your work</h3></header><p>Share a clip or a rough cut and see what others are shooting.</p></article>
+          <article><header><h3>Get help</h3></header><p>Ask a question, or report something that isn't working.</p></article>
+          <article><header><h3>Have your say</h3></header><p>Post an idea and help decide what Wharf does next.</p></article>
+        </div>
         <div class="cta">
-          <a class="btn ghost" href="https://discord.gg/SRCYFMVd5K" rel="noopener">Join the community on Discord</a>
+          <a class="btn primary big" href="https://discord.gg/SRCYFMVd5K" rel="noopener">Join the Discord</a>
+        </div>
+        <p class="follow"><span>Follow Wharf:</span> <a href="https://www.instagram.com/wharfapp/" rel="noopener">Instagram</a> <a href="https://x.com/wharfapp" rel="noopener">X</a> <a href="https://www.youtube.com/@wharfapp" rel="noopener">YouTube</a></p>
         </div>
         <form class="news-form" action="https://app.kit.com/forms/10375411/subscriptions" method="post">
           <label for="news-email">Prefer email? Hear when a big version comes out.</label>
@@ -273,6 +281,7 @@
         <header class="head">
           <h2>Back up your next card with Wharf</h2>
           <p class="sub" id="dl-sub">Pick the file for your computer.</p>
+          <p class="fine">Wharf used to be called Offload. Same app, same data.</p>
         </header>
         <!-- Shown on phones and tablets instead of the files, which only run on a computer (site.js). -->
         <div class="cta center send" data-phone hidden>
@@ -320,6 +329,9 @@
       <a href="roadmap.html">Roadmap</a>
       <a href="privacy.html">Privacy</a>
       <a href="https://discord.gg/SRCYFMVd5K" rel="noopener">Discord</a>
+      <a href="https://www.instagram.com/wharfapp/" rel="noopener">Instagram</a>
+      <a href="https://x.com/wharfapp" rel="noopener">X</a>
+      <a href="https://www.youtube.com/@wharfapp" rel="noopener">YouTube</a>
       <a href="https://github.com/filibbus/wharf" rel="noopener">GitHub</a>
     </div>
   </footer>
