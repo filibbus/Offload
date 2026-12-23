@@ -35,6 +35,9 @@ it and says it can go to testers; `npm run release` only publishes what's under 
 
 ## [Unreleased]
 
+### Improved
+- If you have a tester code, it now says Professional at the bottom of the sidebar. It opens the same features as before.
+
 ## [0.4.5-beta.1] - 2026-12-22
 
 ### Added

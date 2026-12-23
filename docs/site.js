@@ -154,7 +154,7 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus(); } });
   }
 
-  // "Get a free beta code": sends the request to the licence server, where it waits for the owner.
+  // "Ask to try Creator or Professional": sends the request to the licence server, where it waits for the owner.
   // text/plain keeps it a simple request (no preflight); the server reads JSON either way.
   const SIGNUP = 'https://wharf-licences.wharfapp.workers.dev/v1/signup';
   const form = $('#beta-form');
@@ -180,7 +180,7 @@
         const body = await res.json().catch(() => null);
         if (!res.ok) throw new Error(body?.error?.message || 'Something went wrong. Please try again, or email support@wharf.video.');
         form.reset();
-        say("Thanks, your request is in. You'll get an email with your code, usually within a couple of days (check spam if it hasn't arrived). Backing up is free in the meantime.", 'ok');
+        say("Thanks, your request is in. If you get a code, it comes by email. You can already back up for free: no code needed.", 'ok');
       } catch (err) {
         say(err instanceof TypeError ? "Couldn't send. Check your connection and try again, or email support@wharf.video." : err.message, 'err');
       } finally { button.disabled = false; }
