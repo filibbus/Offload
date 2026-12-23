@@ -10,6 +10,7 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ### Added
 - **The Wharf community.** Settings › Updates and feedback now has buttons for our Discord, the website and GitHub. On a Mac they're in the Help menu too. Ask questions, open a ticket when something breaks, or vote on what comes next.
+- **Send feedback.** A button in Settings › Updates and feedback (and the Help menu on a Mac) opens an email to us with your version filled in. You don't need a GitHub or Discord account.
 
 ### Improved
 - The files you download are now called Wharf too: `Wharf-<version>-mac-arm64.dmg`, `Wharf-<version>-mac-x64.dmg` and `Wharf-Setup-<version>.exe`.

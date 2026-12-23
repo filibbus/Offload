@@ -358,3 +358,6 @@ summary.note-head::after { content: "+"; font-size: 22px; line-height: 1; color:
 .learn-steps li::before { content: counter(s); flex: none; width: 24px; font: 600 18px/1.5 var(--display); color: var(--accent-2); }
 .learn-steps p { margin: 0; color: var(--muted); max-width: 640px; }
 .learn-steps b { color: var(--text); font-weight: 600; }
+.learn-steps a { color: var(--accent-2); }
+.learn-steps.plain li::before { content: none; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
