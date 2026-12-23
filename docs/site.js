@@ -186,4 +186,36 @@
       } finally { button.disabled = false; }
     });
   }
+
+  // The email list (Kit). Nothing goes to Kit until someone presses the button. Without scripts the form posts to Kit's own page.
+  const news = $('.news-form');
+  if (news) {
+    const status = $('.form-note', news);
+    const say = (text, cls = '') => { status.textContent = text; status.className = `form-note ${cls}`; };
+    const FAILED = "That didn't go through. Please try again, or email support@wharf.video.";
+    news.noValidate = true; // our own messages instead of the browser's
+    news.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const input = news.elements.email_address;
+      input.value = input.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value)) { say("That email address doesn't look right.", 'err'); input.focus(); return; }
+      const button = $('button', news);
+      button.disabled = true; say('Sending…');
+      try {
+        const res = await fetch(news.action, { method: 'POST', body: new FormData(news), headers: { accept: 'application/json' }, credentials: 'omit' });
+        const body = await res.json().catch(() => null);
+        if (body?.status === 'success') { news.reset(); say('Nearly there. Check your inbox and press the button in our email to confirm.', 'ok'); return; }
+        // Kit sometimes wants to check that it's a person, on its own page.
+        if (body?.status === 'quarantined' && /^https:\/\/([\w-]+\.)*(kit|convertkit)\.com\//.test(body.url || '')) {
+          say('One more step: ');
+          const a = document.createElement('a');
+          a.href = body.url; a.rel = 'noopener'; a.textContent = "show Kit you're not a robot";
+          status.append(a, '.');
+          return;
+        }
+        say(body?.errors?.fields?.includes('email_address') ? "That email address doesn't look right." : FAILED, 'err');
+      } catch { say("Couldn't send. Check your connection and try again, or email support@wharf.video.", 'err'); }
+      finally { button.disabled = false; }
+    });
+  }
 })();
