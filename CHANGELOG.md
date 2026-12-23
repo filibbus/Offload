@@ -1,6 +1,6 @@
 # Patch notes
 
-Every version of Offload and what changed in it. The app shows these notes when an update is
+Every version of Wharf (called Offload until December 2026) and what changed in it. The app shows these notes when an update is
 available and again after it installs. Newest first.
 
 How to write them: put changes under **Unreleased** as you go, grouped as Added, Improved and Fixed.

@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Download Offload
-    url: https://github.com/filibbus/Offload/releases/latest
+  - name: Download Wharf
+    url: https://github.com/filibbus/wharf/releases/latest
     about: The latest version for Mac and Windows.

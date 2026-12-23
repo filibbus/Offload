@@ -1,5 +1,5 @@
 name: Idea or request
-description: Something you'd like Offload to do.
+description: Something you'd like Wharf to do.
 labels: [idea]
 body:
   - type: textarea
@@ -12,4 +12,4 @@ body:
   - type: input
     id: version
     attributes:
-      label: Offload version
+      label: Wharf version

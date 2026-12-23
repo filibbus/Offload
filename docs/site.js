@@ -1,7 +1,7 @@
 // Wharf website (was Offload): fills the download buttons and patch notes from GitHub Releases.
 // If GitHub can't be reached (or the hourly API limit is hit), every button still links to the Releases page.
 (() => {
-  const REPO = 'filibbus/Offload';
+  const REPO = 'filibbus/wharf';
   const RELEASES = `https://github.com/${REPO}/releases`;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
